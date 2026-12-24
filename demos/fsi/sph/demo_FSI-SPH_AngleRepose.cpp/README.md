@@ -5,3 +5,5 @@ This program [demo_FSI-SPH_AngleRepose](./demo_FSI-SPH_AngleRepose.cpp) is a C++
 
 
 <img src="./fig_1.svg" width="100%">
+
+<img src="./fig_2.svg" width="100%">
