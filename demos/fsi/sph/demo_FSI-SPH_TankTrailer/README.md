@@ -1,6 +1,6 @@
 # demo_FSI-SPH_TankTrailer
 
-This program **[demo_FSI-SPH_TankTrailer..cpp](./demo_FSI-SPH_TankTrailer..cpp)** simulates water sloshing in a half-filled horizontal cylindrical tank, coupling multibody dynamics with Smoothed Particle Hydrodynamics (SPH) through Chrono::FSI-SPH. The tank either rides on a towed trailer or follows prescribed acceleration pulses.
+This program **[demo_FSI-SPH_TankTrailer.cpp](./demo_FSI-SPH_TankTrailer.cpp)** simulates water sloshing in a half-filled horizontal cylindrical tank, coupling multibody dynamics with Smoothed Particle Hydrodynamics (SPH) through Chrono::FSI-SPH. The tank either rides on a towed trailer or follows prescribed acceleration pulses.
 
 The fluid is modelled as weakly compressible, using the Tait equation of state and explicit second-order Runge–Kutta integration. Stabilisation comes from δ-SPH density diffusion, unilateral artificial viscosity and diffusion-based particle shifting. Walls are represented by five layers of boundary markers with the Adami condition. Defaults are a 20 mm particle spacing and a $10^{-4}$ s time step. Pressure is initialised hydrostatically.
 
