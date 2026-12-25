@@ -9,3 +9,5 @@ The SPH configuration uses 25 mm particle spacing, second-order Runge–Kutta in
 The main loop advances the coupled system with a 0.1 ms time step for 3 s, writing the sphere's height at every step to `results.txt`.
 
 Optional features depend on build flags and runtime settings. VSG provides real-time visualisation, colouring particles by velocity and hiding one quadrant to expose the interior. Snapshot and particle-data export are disabled by default. If post-processing support is available, the program also generates a Gnuplot graph of sphere height against time.
+
+<img src="./fig_1.svg" width="100%">
