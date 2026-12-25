@@ -9,3 +9,5 @@ At every step, the program records time, the outer cylinder's angular velocity, 
 Optional features include VSG real-time visualisation (showing only the half with negative x), particle data export for ParaView, snapshots and Gnuplot scripts.
 
 One apparent bug: the fluid spans $y \in [-1, 1]$ mm, but initial pressure is $\rho g(2 - y)$. It should probably be $\rho g(1 - y)$.
+
+<img src="./fig_1.svg" width="100%">
