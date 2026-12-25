@@ -5,6 +5,57 @@
 <td> <a href="./demo_FSI-SPH_AngleRepose/README">demo_FSI-SPH_AngleRepose</a></td>
 <td><img src="./demo_FSI-SPH_AngleRepose/fig_3.svg" width="40%"></td>
 </tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_BaffleFlow/README">demo_FSI-SPH_BaffleFlow</a></td>
+<td><img src="./demo_FSI-SPH_BaffleFlow/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_BCE/README">demo_FSI-SPH_BCE</a></td>
+<td><img src="./demo_FSI-SPH_BCE/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_Compressibility/README">demo_FSI-SPH_Compressibility</a></td>
+<td><img src="./demo_FSI-SPH_Compressibility/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_Cone_Drop/README">demo_FSI-SPH_Cone_Drop</a></td>
+<td><img src="./demo_FSI-SPH_Cone_Drop/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_CouetteFlow/README">demo_FSI-SPH_CouetteFlow</a></td>
+<td><img src="./demo_FSI-SPH_CouetteFlow/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_CylindricalTank/README">demo_FSI-SPH_CylindricalTank</a></td>
+<td><img src="./demo_FSI-SPH_CylindricalTank/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_DamBreak/README">demo_FSI-SPH_DamBreak</a></td>
+<td><img src="./demo_FSI-SPH_DamBreak/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_EmbeddedObject/README">demo_FSI-SPH_EmbeddedObject</a></td>
+<td><img src="./demo_FSI-SPH_EmbeddedObject/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_FEAdirections/README">demo_FSI-SPH_FEAdirections</a></td>
+<td><img src="./demo_FSI-SPH_FEAdirections/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_Flexible_Cable/README">demo_FSI-SPH_Flexible_Cable</a></td>
+<td><img src="./demo_FSI-SPH_Flexible_Cable/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
