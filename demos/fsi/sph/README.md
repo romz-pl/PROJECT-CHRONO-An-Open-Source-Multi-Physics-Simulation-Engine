@@ -2,8 +2,8 @@
 
 <table>
 <tr>
-<td>[demo_FSI-SPH_AngleRepose](./demo_FSI-SPH_AngleRepose/README)</td>
-<td><img src="./demo_FSI-SPH_AngleRepose/fig_1.svg" width="100%"></td>
+<td> <a href="./demo_FSI-SPH_AngleRepose/README">demo_FSI-SPH_AngleRepose</a></td>
+<td><img src="./demo_FSI-SPH_AngleRepose/fig_3.svg" width="40%"></td>
 </tr>
 </table>
 
