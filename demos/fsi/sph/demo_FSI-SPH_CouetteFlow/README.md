@@ -1,6 +1,6 @@
 # demo_FSI-SPH_CouetteFlow
 
-This C++ program uses Project Chrono to simulate Couette flow between coaxial cylinders, coupling a smoothed particle hydrodynamics (SPH) fluid solver with multibody dynamics. The inner cylinder (radius 3.8 mm) is fixed, while a motor spins the outer cylinder (radius 5 mm) at a constant 62/60 ≈ 1.03 rad/s. A fixed plate closes the bottom.
+This C++ program **[demo_FSI-SPH_CouetteFlow.cpp](./demo_FSI-SPH_CouetteFlow)** uses Project Chrono to simulate Couette flow between coaxial cylinders, coupling a smoothed particle hydrodynamics (SPH) fluid solver with multibody dynamics. The inner cylinder (radius 3.8 mm) is fixed, while a motor spins the outer cylinder (radius 5 mm) at a constant 62/60 ≈ 1.03 rad/s. A fixed plate closes the bottom.
 
 The fluid has the density and viscosity of water, fills the annulus to a height of 2 mm, and is subject to gravity. Solid boundaries are represented by boundary-condition-enforcing (BCE) markers. The solver uses implicit SPH with a Jacobi linear solver (200 maximum iterations), 0.15 mm particle spacing and a 0.5 ms time step, over 1 s of simulated time.
 
