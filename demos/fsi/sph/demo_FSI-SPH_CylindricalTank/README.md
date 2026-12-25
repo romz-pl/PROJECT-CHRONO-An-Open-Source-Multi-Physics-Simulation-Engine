@@ -1,6 +1,6 @@
 # demo_FSI-SPH_CylindricalTank
 
-This Project Chrono program simulates fluid–solid interaction between water and a buoyant sphere, coupling Smoothed Particle Hydrodynamics (SPH) for the fluid with multibody dynamics for the solid.
+This Project Chrono program **[demo_FSI-SPH_CylindricalTank.cpp](./demo_FSI-SPH_CylindricalTank.cpp)** simulates fluid–solid interaction between water and a buoyant sphere, coupling Smoothed Particle Hydrodynamics (SPH) for the fluid with multibody dynamics for the solid.
 
 The fluid fills an annular tank (inner radius 0.2 m, outer radius 0.8 m) to a height of 1 m. A sphere of radius 0.12 m and density 300 kg/m³, lighter than the fluid (1000 kg/m³), is released submerged at a height of 0.7 m, so buoyancy should drive it upwards.
 
