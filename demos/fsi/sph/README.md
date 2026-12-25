@@ -56,6 +56,51 @@
 <td><img src="./demo_FSI-SPH_Flexible_Cable/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td> <a href="./demo_FSI-SPH_Flexible_Plate/README">demo_FSI-SPH_Flexible_Plate</a></td>
+<td><img src="./demo_FSI-SPH_Flexible_Plate/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_Flexible_Toroidal_Tire/README">demo_FSI-SPH_Flexible_Toroidal_Tire</a></td>
+<td><img src="./demo_FSI-SPH_Flexible_Toroidal_Tire/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_Kernels/README">demo_FSI-SPH_Kernels</a></td>
+<td><img src="./demo_FSI-SPH_Kernels/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_ObjectDrop/README">demo_FSI-SPH_ObjectDrop</a></td>
+<td><img src="./demo_FSI-SPH_ObjectDrop/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_PlateSinkage/README">demo_FSI-SPH_PlateSinkage</a></td>
+<td><img src="./demo_FSI-SPH_PlateSinkage/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_Poiseuille_flow/README">demo_FSI-SPH_Poiseuille_flow</a></td>
+<td><img src="./demo_FSI-SPH_Poiseuille_flow/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_RassorDrum/README">demo_FSI-SPH_RassorDrum</a></td>
+<td><img src="./demo_FSI-SPH_RassorDrum/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_TankTrailer/README">demo_FSI-SPH_TankTrailer</a></td>
+<td><img src="./demo_FSI-SPH_TankTrailer/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td> <a href="./demo_FSI-SPH_WaveTank/README">demo_FSI-SPH_WaveTank</a></td>
+<td><img src="./demo_FSI-SPH_WaveTank/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
