@@ -1,3 +1,12 @@
+
+
+<table>
+<tr>
+<td>[demo_FSI-SPH_AngleRepose](./demo_FSI-SPH_AngleRepose/README)</td>
+<td><img src="./demo_FSI-SPH_AngleRepose/fig_1.svg" width="100%"></td>
+</tr>
+</table>
+
 > [!NOTE]
 > Claude, Sonet 5.6
 
