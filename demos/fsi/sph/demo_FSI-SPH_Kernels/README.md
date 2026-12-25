@@ -6,7 +6,9 @@ With smoothing length $h=1$, the program samples each kernel and its gradient at
 
 The main numerical test is the normalisation condition:
 
-$$\int_{\mathbb{R}^3} W(\lVert\mathbf{x}\rVert,h)\,dV = 1$$
+$$
+\int_{\mathbb{R}^3} W(\lVert \mathbf{x} \rVert h) dV = 1
+$$
 
 Exploiting radial symmetry, the code integrates over one octant using a uniform Riemann sum with spacing $\Delta=3h/500$, then multiplies by eight. This requires about 126 million points per kernel, in a serial triple loop.
 
