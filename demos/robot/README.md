@@ -1,0 +1,31 @@
+# Robot Demos
+
+## curiosity
+
+<table>
+<tr>
+<td><a href="./curiosity/demo_ROBOT_Curiosity_Rigid/README.md">demo_ROBOT_Curiosity_Rigid</a></td>
+<td><img src="./curiosity/demo_ROBOT_Curiosity_Rigid/fig_3.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./curiosity/demo_ROBOT_Curiosity_SCM/README.md">demo_ROBOT_Curiosity_SCM</a></td>
+<td><img src="./curiosity/demo_ROBOT_Curiosity_SCM/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./curiosity/demo_ROBOT_Curiosity_SCM_Sensor/README.md">demo_ROBOT_Curiosity_SCM_Sensor</a></td>
+<td><img src="./curiosity/demo_ROBOT_Curiosity_SCM_Sensor/fig_1.svg" width="40%"></td>
+</tr>
+
+</table>
+
+> [!NOTE]
+> Claude, Sonet 5.6
+
+> [!NOTE]
+> Describe the following C++ program in 200 words.
+> Focus on the numerical simulation aspects.
+
+> [!NOTE]
+> Generate a graphical representation of the physical process for the C++ program and save it as an SVG file.
