@@ -29,6 +29,21 @@
 </tr>
 </table>
 
+## industrial
+
+<table>
+<tr>
+<td><a href="./industrial/demo_ROBOT_Industrial/README.md">demo_ROBOT_Industrial</a></td>
+<td><img src="./industrial/demo_ROBOT_Industrial/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./industrial/demo_ROBOT_Industrial_SCARA/README.md">demo_ROBOT_Industrial_SCARA</a></td>
+<td><img src="./industrial/demo_ROBOT_Industrial_SCARA/fig_1.svg" width="40%"></td>
+</tr>
+</tr>
+</table>
+
 ---
 
 > [!NOTE]
