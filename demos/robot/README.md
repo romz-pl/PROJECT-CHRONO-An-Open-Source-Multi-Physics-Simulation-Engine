@@ -17,8 +17,19 @@
 <td><a href="./curiosity/demo_ROBOT_Curiosity_SCM_Sensor/README.md">demo_ROBOT_Curiosity_SCM_Sensor</a></td>
 <td><img src="./curiosity/demo_ROBOT_Curiosity_SCM_Sensor/fig_1.svg" width="40%"></td>
 </tr>
-
 </table>
+
+## hexy
+
+<table>
+<tr>
+<td><a href="./hexy/demo_ROBOT_LittleHexy/README.md">demo_ROBOT_LittleHexy</a></td>
+<td><img src="./hexy/demo_ROBOT_LittleHexy/fig_1.svg" width="40%"></td>
+</tr>
+</tr>
+</table>
+
+---
 
 > [!NOTE]
 > Claude, Sonet 5.6
