@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td><a href="./curiosity/demo_ROBOT_Curiosity_Rigid/README.md">demo_ROBOT_Curiosity_Rigid</a></td>
-<td><img src="./curiosity/demo_ROBOT_Curiosity_Rigid/fig_3.svg" width="40%"></td>
+<td><img src="./curiosity/demo_ROBOT_Curiosity_Rigid/fig_1.svg" width="40%"></td>
 </tr>
 
 <tr>
