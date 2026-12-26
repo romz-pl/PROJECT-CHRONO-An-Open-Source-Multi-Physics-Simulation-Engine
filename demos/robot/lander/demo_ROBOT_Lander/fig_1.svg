@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker><marker id="f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker></defs>
+<rect width="1920" height="1080" fill="#0f172a"/>
+<text x="960" y="62" font-size="44" fill="#e2e8f0" text-anchor="middle">Lunar lander drop: physical process</text>
+<text x="960" y="104" font-size="22" fill="#94a3b8" text-anchor="middle">Schematic side view, not to scale (2 of the 4 legs shown; clearance exaggerated)</text>
+<rect x="60" y="135" width="580" height="660" rx="16" fill="#1e293b"/>
+<text x="350" y="185" font-size="32" fill="#e2e8f0" text-anchor="middle">1. Initial state</text>
+<text x="350" y="220" font-size="24" fill="#94a3b8" text-anchor="middle">t = 0</text>
+<line x1="295" y1="460" x2="210" y2="610" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="178" y="608" width="64" height="12" rx="4" fill="#f8fafc"/>
+<line x1="405" y1="460" x2="490" y2="610" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="458" y="608" width="64" height="12" rx="4" fill="#f8fafc"/>
+<rect x="290" y="290" width="120" height="210" rx="10" fill="#64748b" stroke="#e2e8f0" stroke-width="3"/>
+<circle cx="350" cy="395" r="9" fill="#fbbf24"/>
+<rect x="110" y="660" width="480" height="40" fill="#475569"/>
+<text x="350" y="688" font-size="20" fill="#e2e8f0" text-anchor="middle">fixed platform, 10 × 10 × 0.5 m</text>
+<line x1="350" y1="500" x2="350" y2="585" stroke="#38bdf8" stroke-width="6" marker-end="url(#v)"/>
+<line x1="135" y1="300" x2="135" y2="400" stroke="#fbbf24" stroke-width="6" marker-end="url(#g)"/>
+<text x="135" y="285" font-size="28" fill="#fbbf24" text-anchor="middle">g</text>
+<path d="M545 620H575M560 620V660" stroke="#e2e8f0" stroke-width="3"/>
+<text x="565" y="605" font-size="20" fill="#e2e8f0" text-anchor="middle">gap 0.01 m</text>
+<text x="350" y="740" font-size="26" fill="#38bdf8" text-anchor="middle">v₀ = √(2 g h) ≈ 2.55 m/s downward</text>
+<text x="350" y="775" font-size="22" fill="#e2e8f0" text-anchor="middle">h = 2 m (imposed, not simulated)</text>
+<rect x="670" y="135" width="580" height="660" rx="16" fill="#1e293b"/>
+<text x="960" y="185" font-size="32" fill="#e2e8f0" text-anchor="middle">2. Touchdown</text>
+<text x="960" y="220" font-size="24" fill="#94a3b8" text-anchor="middle">t ≈ 3.9 ms</text>
+<line x1="905" y1="500" x2="820" y2="650" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="788" y="648" width="64" height="12" rx="4" fill="#f8fafc"/>
+<line x1="1015" y1="500" x2="1100" y2="650" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="1068" y="648" width="64" height="12" rx="4" fill="#f8fafc"/>
+<rect x="900" y="330" width="120" height="210" rx="10" fill="#64748b" stroke="#e2e8f0" stroke-width="3"/>
+<circle cx="960" cy="435" r="9" fill="#fbbf24"/>
+<rect x="720" y="660" width="480" height="40" fill="#475569"/>
+<text x="960" y="688" font-size="20" fill="#e2e8f0" text-anchor="middle">fixed platform, 10 × 10 × 0.5 m</text>
+<line x1="960" y1="540" x2="960" y2="625" stroke="#38bdf8" stroke-width="6" marker-end="url(#v)"/>
+<line x1="745" y1="300" x2="745" y2="400" stroke="#fbbf24" stroke-width="6" marker-end="url(#g)"/>
+<text x="745" y="285" font-size="28" fill="#fbbf24" text-anchor="middle">g</text>
+<line x1="820" y1="658" x2="820" y2="545" stroke="#4ade80" stroke-width="6" marker-end="url(#n)"/>
+<text x="820" y="530" font-size="26" fill="#4ade80" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>n</tspan></text>
+<line x1="820" y1="664" x2="750" y2="664" stroke="#f472b6" stroke-width="6" marker-end="url(#f)"/>
+<text x="765" y="645" font-size="26" fill="#f472b6" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>t</tspan></text>
+<line x1="1100" y1="658" x2="1100" y2="545" stroke="#4ade80" stroke-width="6" marker-end="url(#n)"/>
+<text x="1100" y="530" font-size="26" fill="#4ade80" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>n</tspan></text>
+<line x1="1100" y1="664" x2="1170" y2="664" stroke="#f472b6" stroke-width="6" marker-end="url(#f)"/>
+<text x="1155" y="645" font-size="26" fill="#f472b6" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>t</tspan></text>
+<text x="960" y="740" font-size="26" fill="#38bdf8" text-anchor="middle">Impact speed ≈ 2.55 m/s</text>
+<text x="960" y="775" font-size="22" fill="#e2e8f0" text-anchor="middle">Restitution 0.05: very little rebound</text>
+<rect x="1280" y="135" width="580" height="660" rx="16" fill="#1e293b"/>
+<text x="1570" y="185" font-size="32" fill="#e2e8f0" text-anchor="middle">3. Settled (expected)</text>
+<text x="1570" y="220" font-size="24" fill="#94a3b8" text-anchor="middle">later time</text>
+<line x1="1515" y1="500" x2="1430" y2="650" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="1398" y="648" width="64" height="12" rx="4" fill="#f8fafc"/>
+<line x1="1625" y1="500" x2="1710" y2="650" stroke="#cbd5e1" stroke-width="12"/>
+<rect x="1678" y="648" width="64" height="12" rx="4" fill="#f8fafc"/>
+<rect x="1510" y="330" width="120" height="210" rx="10" fill="#64748b" stroke="#e2e8f0" stroke-width="3"/>
+<circle cx="1570" cy="435" r="9" fill="#fbbf24"/>
+<rect x="1330" y="660" width="480" height="40" fill="#475569"/>
+<text x="1570" y="688" font-size="20" fill="#e2e8f0" text-anchor="middle">fixed platform, 10 × 10 × 0.5 m</text>
+<line x1="1355" y1="300" x2="1355" y2="400" stroke="#fbbf24" stroke-width="6" marker-end="url(#g)"/>
+<text x="1355" y="285" font-size="28" fill="#fbbf24" text-anchor="middle">g</text>
+<line x1="1430" y1="658" x2="1430" y2="590" stroke="#4ade80" stroke-width="6" marker-end="url(#n)"/>
+<text x="1430" y="575" font-size="26" fill="#4ade80" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>n</tspan></text>
+<line x1="1430" y1="664" x2="1360" y2="664" stroke="#f472b6" stroke-width="6" marker-end="url(#f)"/>
+<text x="1375" y="645" font-size="26" fill="#f472b6" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>t</tspan></text>
+<line x1="1710" y1="658" x2="1710" y2="590" stroke="#4ade80" stroke-width="6" marker-end="url(#n)"/>
+<text x="1710" y="575" font-size="26" fill="#4ade80" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>n</tspan></text>
+<line x1="1710" y1="664" x2="1780" y2="664" stroke="#f472b6" stroke-width="6" marker-end="url(#f)"/>
+<text x="1765" y="645" font-size="26" fill="#f472b6" text-anchor="middle">λ<tspan baseline-shift='sub' font-size='70%'>t</tspan></text>
+<text x="1570" y="740" font-size="26" fill="#4ade80" text-anchor="middle">v → 0,  Σλ<tspan baseline-shift='sub' font-size='70%'>n</tspan> / Δt → m g</text>
+<text x="1570" y="775" font-size="22" fill="#e2e8f0" text-anchor="middle">Friction resists sliding of the footpads</text>
+<text x="960" y="840" font-size="28" fill="#e2e8f0" text-anchor="middle">One time step, Δt = 10<tspan baseline-shift='super' font-size='70%'>−4</tspan> s (repeats while the window is open)</text>
+<rect x="60" y="865" width="420" height="110" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<text x="270" y="910" font-size="28" fill="#e2e8f0" text-anchor="middle">Collision detection</text>
+<text x="270" y="950" font-size="19" fill="#cbd5e1" text-anchor="middle">Bullet: contact points, gaps</text>
+<line x1="482" y1="920" x2="516" y2="920" stroke="#94a3b8" stroke-width="6" marker-end="url(#k)"/>
+<rect x="520" y="865" width="420" height="110" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<text x="730" y="910" font-size="28" fill="#e2e8f0" text-anchor="middle">Contact problem</text>
+<text x="730" y="950" font-size="19" fill="#cbd5e1" text-anchor="middle">0 ≤ gap, λ<tspan baseline-shift='sub' font-size='70%'>n</tspan> ≥ 0 (complementary), |λ<tspan baseline-shift='sub' font-size='70%'>t</tspan>| ≤ μλ<tspan baseline-shift='sub' font-size='70%'>n</tspan></text>
+<line x1="942" y1="920" x2="976" y2="920" stroke="#94a3b8" stroke-width="6" marker-end="url(#k)"/>
+<rect x="980" y="865" width="420" height="110" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<text x="1190" y="910" font-size="28" fill="#e2e8f0" text-anchor="middle">Iterative solve</text>
+<text x="1190" y="950" font-size="19" fill="#cbd5e1" text-anchor="middle">Barzilai–Borwein</text>
+<line x1="1402" y1="920" x2="1436" y2="920" stroke="#94a3b8" stroke-width="6" marker-end="url(#k)"/>
+<rect x="1440" y="865" width="420" height="110" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<text x="1650" y="910" font-size="28" fill="#e2e8f0" text-anchor="middle">State update</text>
+<text x="1650" y="950" font-size="19" fill="#cbd5e1" text-anchor="middle">linearised implicit Euler</text>
+<path d="M1650 977V1010H270V983" fill="none" stroke="#94a3b8" stroke-width="4" marker-end="url(#k)"/>
+<text x="960" y="1050" font-size="21" fill="#94a3b8" text-anchor="middle">g = 1.62 m/s²   |   friction μ = 0.7   |   blue: velocity, amber: gravity, green: normal impulse, pink: friction impulse</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiYWE5ZjE2Zi03NDhhLTQ5MzQtYmU1OS00NjYxYTE5NmE3M2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI+bfDMGTmE/TBpFNlfwuxYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxYjkxZjcwZC02MWU4LTQ5ZjctODhhYS1mYjg1NmFkZGMxMDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoREorNRoiqCc9wEuiMHvQbwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsaI5TMXDSkssHmzwyRqmJKUFhXWuKPmvz+KWaWVkRqukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNhdRPxVtQyftKzD9X0FNakAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICMBywH7VJka4mP1pwAMuCVBPGdtSW4WMXOq4hFL//y1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSYJZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJhYTlmMTZmLTc0OGEtNDkzNC1iZTU5LTQ2NjFhMTk2YTczYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjZiODY1NmRlLWRjOWEtNDVkMy05YTI4LWI3NjFjY2YxYjJlY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCxojlMxcNKSywebPDJGqYkpQWFda4o+a/P4pZpZWRGq6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWwbvf7JXVuGCDG91K4SibLobUyiMIxLsKpwAOV0O8HiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2/bc8dqMaf1Rtv3atr/SC0FiGusGwfPVRD+L9/B8MQF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEb6xlfxC/NA6Ncw8dS8R+aEkLnR8rjcMn54aydORqnE0hjnoF+sYAf/S2r1X5vNKZkDvclTrEpPQ8N+bMqEuOg=</c2pa:manifest></metadata></svg>
