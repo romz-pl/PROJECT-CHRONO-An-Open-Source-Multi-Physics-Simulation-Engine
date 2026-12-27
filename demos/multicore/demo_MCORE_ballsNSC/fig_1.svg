@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, sans-serif" fill="#1d2733" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="1920" height="1080" fill="#f4f7fa"/>
+<text x="960" y="65" font-size="42" text-anchor="middle" font-weight="bold">Spheres settling in a tilted container (Chrono::Multicore, NSC)</text>
+<text x="960" y="105" font-size="24" text-anchor="middle" >25 spheres · r = 0.15 m · m = 1 kg · μ = 0.4 · tilt 9° · g = 9.81 m/s²</text>
+<rect x="30" y="135" width="600" height="845" fill="#fff" rx="16" stroke="#cbd5df"/>
+<text x="330" y="180" font-size="30" text-anchor="middle" font-weight="bold">1. Release (t = 0)</text>
+<text x="330" y="213" font-size="21" text-anchor="middle" >5 × 5 grid at z = 1 m, zero velocity</text>
+<text x="330" y="260" font-size="20" text-anchor="middle" >Side view (X–Z)</text>
+<g transform="translate(330,450) rotate(9)">
+<rect x="-275.0" y="0" width="550.0" height="25.0" fill="#8795a5" />
+<rect x="-275.0" y="-125" width="25.0" height="125" fill="#8795a5" />
+<rect x="250" y="-125" width="25.0" height="125" fill="#8795a5" />
+</g>
+<circle cx="230.0" cy="325.0" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="280.0" cy="325.0" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="330.0" cy="325.0" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="380.0" cy="325.0" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="430.0" cy="325.0" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<path d="M230.0 347.0L230.0 393.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M280.0 347.0L280.0 393.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M330.0 347.0L330.0 393.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M380.0 347.0L380.0 393.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M430.0 347.0L430.0 393.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="330" y="650" font-size="20" text-anchor="middle" >Top view (X–Y)</text>
+<rect x="180.39999999999998" y="660.4" width="299.20000000000005" height="299.20000000000005" fill="#8795a5" />
+<rect x="194" y="674" width="272" height="272" fill="#e8eef4" />
+<circle cx="275.6" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="275.6" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="275.6" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="275.6" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="275.6" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="302.8" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="302.8" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="302.8" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="302.8" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="302.8" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="330.0" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="330.0" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="330.0" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="330.0" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="330.0" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="357.2" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="357.2" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="357.2" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="357.2" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="357.2" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="384.4" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="384.4" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="384.4" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="384.4" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="384.4" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<text x="330" y="976" font-size="18" text-anchor="middle" >5 lanes × 5 spheres</text>
+<rect x="660" y="135" width="600" height="845" fill="#fff" rx="16" stroke="#cbd5df"/>
+<text x="960" y="180" font-size="30" text-anchor="middle" font-weight="bold">2. Impact and rolling</text>
+<text x="960" y="213" font-size="21" text-anchor="middle" >Frictional contact; motion downhill (+X)</text>
+<text x="960" y="260" font-size="20" text-anchor="middle" >Side view (X–Z)</text>
+<g transform="translate(960,450) rotate(9)">
+<rect x="-275.0" y="0" width="550.0" height="25.0" fill="#8795a5" />
+<rect x="-275.0" y="-125" width="25.0" height="125" fill="#8795a5" />
+<rect x="250" y="-125" width="25.0" height="125" fill="#8795a5" />
+</g>
+<circle cx="888.9" cy="419.7" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="944.4" cy="428.5" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1006.1" cy="438.3" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1067.9" cy="448.1" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1129.6" cy="457.9" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<path d="M934.5 380.2L1064.5 401.2" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="960" y="650" font-size="20" text-anchor="middle" >Top view (X–Y)</text>
+<rect x="810.4" y="660.4" width="299.20000000000005" height="299.20000000000005" fill="#8795a5" />
+<rect x="824" y="674" width="272" height="272" fill="#e8eef4" />
+<circle cx="919.2" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="919.2" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="919.2" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="919.2" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="919.2" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="949.8" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="949.8" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="949.8" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="949.8" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="949.8" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="983.8" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="983.8" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="983.8" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="983.8" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="983.8" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1017.8" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1017.8" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1017.8" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1017.8" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1017.8" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1051.8" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1051.8" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1051.8" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1051.8" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1051.8" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<text x="960" y="976" font-size="18" text-anchor="middle" >5 lanes × 5 spheres</text>
+<rect x="1290" y="135" width="600" height="845" fill="#fff" rx="16" stroke="#cbd5df"/>
+<text x="1590" y="180" font-size="30" text-anchor="middle" font-weight="bold">3. At rest</text>
+<text x="1590" y="213" font-size="21" text-anchor="middle" >Spheres collect against the lower wall</text>
+<text x="1590" y="260" font-size="20" text-anchor="middle" >Side view (X–Z)</text>
+<g transform="translate(1590,450) rotate(9)">
+<rect x="-275.0" y="0" width="550.0" height="25.0" fill="#8795a5" />
+<rect x="-275.0" y="-125" width="25.0" height="125" fill="#8795a5" />
+<rect x="250" y="-125" width="25.0" height="125" fill="#8795a5" />
+</g>
+<circle cx="1821.3" cy="467.7" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1784.3" cy="461.8" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1747.3" cy="455.9" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1710.2" cy="450.1" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1673.2" cy="444.2" r="18.75" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<path d="M1440.0 540.0L1440.0 605.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1570" y="585" font-size="22" text-anchor="middle" fill="#c0392b">Load on box ≈ 245 N</text>
+<text x="1590" y="650" font-size="20" text-anchor="middle" >Top view (X–Y)</text>
+<rect x="1440.4" y="660.4" width="299.20000000000005" height="299.20000000000005" fill="#8795a5" />
+<rect x="1454" y="674" width="272" height="272" fill="#e8eef4" />
+<circle cx="1715.8" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1715.8" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1715.8" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1715.8" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1715.8" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1695.4" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1695.4" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1695.4" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1695.4" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1695.4" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1675.0" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1675.0" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1675.0" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1675.0" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1675.0" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1654.6" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1654.6" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1654.6" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1654.6" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1654.6" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1634.2" cy="864.4" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1634.2" cy="837.2" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1634.2" cy="810.0" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1634.2" cy="782.8" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<circle cx="1634.2" cy="755.6" r="10.2" fill="#2e86c1" stroke="#12476b" stroke-width="2"/>
+<text x="1590" y="976" font-size="18" text-anchor="middle" >Each lane forms a line at +X</text>
+<path d="M625.0 450.0L665.0 450.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1255.0 450.0L1295.0 450.0" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="960" y="1015" font-size="24" text-anchor="middle" >Each 1 ms step: collision detection → APGD solution of contact constraints → update velocities and positions</text>
+<text x="960" y="1052" font-size="19" text-anchor="middle" fill="#66717e">Schematic based on the program’s parameters, not computed simulation output</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjY2ZlNDNlYi1iYzlmLTQxNTctYjk3MC0wN2E1NDM1OGJmZWEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaD2Hfrlr+UJL6m3urrNXRR0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4NGM2MjE3MC1kMjFjLTQ2YWUtYWM0Yi1kNjBlMjIwNGE5ODBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNotgWD+0pCLLYKMPyuzeVZYwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggFtYEzsdDS8BfUJaxfOU0tztnkFWRXKSyz90gGjWptrOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIUBxBcsYfJ4WIFVAvq0Rh4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEufQQnJNXnSvcq2bat43L1iv+rOVezZFt4N4QQcYeShZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTMPZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNjZmU0M2ViLWJjOWYtNDE1Ny1iOTcwLTA3YTU0MzU4YmZlYS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU2Y2MxMjk3LWRhMTYtNDc1OS05NjJlLWM2ZDAyYmFlMjhkYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAW1gTOx0NLwF9QlrF85TS3O2eQVZFcpLLP3SAaNam2s6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg6Ts6Qcy1VU6pPPFDrEXH05BSFtrbFNg89q4+fdgNayaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggI2tJwYd7JJtfiLMZAQ8JPvwW1o3z2yKvb/TUpsLnVEV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOYvH6FiRrcpl6H6G/Fcl1t9C9Yl8tv58L2b61V2kchxLHt7wf+Car7evt5J/xsabg6QMNaV+uTtNMpnbMQnC08=</c2pa:manifest></metadata></svg>
