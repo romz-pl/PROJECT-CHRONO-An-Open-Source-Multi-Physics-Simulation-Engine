@@ -26,7 +26,6 @@
 <td><a href="./hexy/demo_ROBOT_LittleHexy/README.md">demo_ROBOT_LittleHexy</a></td>
 <td><img src="./hexy/demo_ROBOT_LittleHexy/fig_1.svg" width="40%"></td>
 </tr>
-</tr>
 </table>
 
 ## industrial
@@ -40,7 +39,6 @@
 <tr>
 <td><a href="./industrial/demo_ROBOT_Industrial_SCARA/README.md">demo_ROBOT_Industrial_SCARA</a></td>
 <td><img src="./industrial/demo_ROBOT_Industrial_SCARA/fig_1.svg" width="40%"></td>
-</tr>
 </tr>
 </table>
 
@@ -56,6 +54,30 @@
 <td><a href="./lander/demo_ROBOT_Lander_CRM/README.md">demo_ROBOT_Lander_CRM</a></td>
 <td><img src="./lander/demo_ROBOT_Lander_CRM/fig_1.svg" width="40%"></td>
 </tr>
+</table>
+
+
+## robosimian / multicore
+
+<table>
+<tr>
+<td><a href="./robosimian/multicore/demo_ROBOT_RoboSimian_Granular/README.md">demo_ROBOT_RoboSimian_Granular</a></td>
+<td><img src="./robosimian/multicore/demo_ROBOT_RoboSimian_Granular/fig_1.svg" width="40%"></td>
+</tr>
+</table>
+
+
+## robosimian / sequential
+
+<table>
+<tr>
+<td><a href="./robosimian/sequential/demo_ROBOT_RoboSimian_Rigid/README.md">demo_ROBOT_RoboSimian_Rigid</a></td>
+<td><img src="./robosimian/sequential/demo_ROBOT_RoboSimian_Rigid/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./robosimian/sequential/demo_ROBOT_RoboSimian_SCM/README.md">demo_ROBOT_RoboSimian_SCM</a></td>
+<td><img src="./robosimian/sequential/demo_ROBOT_RoboSimian_SCM/fig_1.svg" width="40%"></td>
 </tr>
 </table>
 
