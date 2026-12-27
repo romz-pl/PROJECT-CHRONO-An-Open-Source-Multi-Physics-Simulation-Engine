@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f2937"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker></defs>
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
+<text x="60" y="66" font-size="40" fill="#1f2937" text-anchor="start" font-weight="700">Two capsules on a floor with position-dependent friction</text>
+<text x="60" y="104" font-size="22" fill="#4b5563" text-anchor="start" font-weight="400">Chrono::Multicore, smooth (penalty) contact · Δt = 1 ms · g = 10 m/s² along −Y · m = 10 kg · I = 1 kg·m²</text>
+<text x="100" y="170" font-size="28" fill="#1f2937" text-anchor="start" font-weight="700">Top view (X–Z plane)</text>
+<rect x="100" y="210" width="760" height="380" rx="0" fill="#fde6d8" stroke="none" stroke-width="2" />
+<rect x="100" y="590" width="760" height="380" rx="0" fill="#dbe7ff" stroke="none" stroke-width="2" />
+<rect x="100" y="210" width="760" height="760" rx="0" fill="none" stroke="#1f2937" stroke-width="2" />
+<line x1="100" y1="590" x2="860" y2="590" stroke="#6b7280" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="114.25" y="248.0" font-size="24" fill="#c2410c" text-anchor="start" font-weight="700">z ≤ 0 :  μ = 0.8</text>
+<text x="114.25" y="946.25" font-size="24" fill="#1d4ed8" text-anchor="start" font-weight="700">z &gt; 0 :  μ = 0.3</text>
+<rect x="502.325" y="457.0" width="38.0" height="76.0" rx="19.0" fill="#ffffff" stroke="#c2410c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="366.0" y="457.0" width="38.0" height="76.0" rx="19.0" fill="#c2410c" stroke="#c2410c" stroke-width="2" />
+<line x1="407" y1="495" x2="499.32500000000005" y2="495" stroke="#c2410c" stroke-width="3" marker-end="url(#r)"/>
+<line x1="543.325" y1="495" x2="850.5" y2="495" stroke="#c2410c" stroke-width="3" marker-end="url(#r)" stroke-dasharray="4 7"/>
+<text x="385" y="445" font-size="22" fill="#c2410c" text-anchor="middle" font-weight="700">Obj 1</text>
+<text x="356.5" y="502" font-size="20" fill="#c2410c" text-anchor="end" font-weight="400">5 m/s</text>
+<text x="521.325" y="561" font-size="20" fill="#c2410c" text-anchor="middle" font-weight="400">rolling starts: t ≈ 0.45 s</text>
+<text x="521.325" y="585" font-size="20" fill="#c2410c" text-anchor="middle" font-weight="400">Δx ≈ 1.44 m</text>
+<rect x="729.47" y="647.0" width="38.0" height="76.0" rx="19.0" fill="#ffffff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="366.0" y="647.0" width="38.0" height="76.0" rx="19.0" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2" />
+<line x1="407" y1="685" x2="726.47" y2="685" stroke="#1d4ed8" stroke-width="3" marker-end="url(#b)"/>
+<line x1="770.47" y1="685" x2="850.5" y2="685" stroke="#1d4ed8" stroke-width="3" marker-end="url(#b)" stroke-dasharray="4 7"/>
+<text x="385" y="635" font-size="22" fill="#1d4ed8" text-anchor="middle" font-weight="700">Obj 2</text>
+<text x="356.5" y="692" font-size="20" fill="#1d4ed8" text-anchor="end" font-weight="400">5 m/s</text>
+<text x="748.47" y="751" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="400">rolling starts: t ≈ 1.19 s</text>
+<text x="748.47" y="775" font-size="20" fill="#1d4ed8" text-anchor="middle" font-weight="400">Δx ≈ 3.83 m</text>
+<line x1="100" y1="985" x2="195" y2="985" stroke="#1f2937" stroke-width="3" marker-end="url(#k)"/>
+<text x="207" y="992" font-size="22" fill="#1f2937" text-anchor="start" font-weight="400">X</text>
+<line x1="100" y1="985" x2="100" y2="1045" stroke="#1f2937" stroke-width="3" marker-end="url(#k)"/>
+<text x="114" y="1050" font-size="22" fill="#1f2937" text-anchor="start" font-weight="400">Z</text>
+<text x="860" y="992" font-size="20" fill="#4b5563" text-anchor="end" font-weight="400">floor 8 m × 8 m, fixed</text>
+<text x="960" y="170" font-size="28" fill="#1f2937" text-anchor="start" font-weight="700">Side view while sliding (X–Y plane)</text>
+<rect x="1000" y="420" width="760" height="26" rx="0" fill="#e5e7eb" stroke="none" stroke-width="2" />
+<line x1="1000" y1="420" x2="1760" y2="420" stroke="#1f2937" stroke-width="2"/>
+<circle cx="1350" cy="330" r="90" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+<circle cx="1350" cy="330" r="5" fill="#1f2937"/>
+<line x1="1350" y1="330" x2="1580" y2="330" stroke="#15803d" stroke-width="5" marker-end="url(#g)"/>
+<text x="1590" y="338" font-size="22" fill="#15803d" text-anchor="start" font-weight="400">velocity v</text>
+<line x1="1350" y1="330" x2="1350" y2="480" stroke="#1f2937" stroke-width="5" marker-end="url(#k)"/>
+<text x="1362" y="495" font-size="22" fill="#1f2937" text-anchor="start" font-weight="400">mg = 100 N</text>
+<line x1="1352" y1="420" x2="1352" y2="210" stroke="#1d4ed8" stroke-width="5" marker-end="url(#b)"/>
+<text x="1364" y="222" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="400">normal force N (from penalty overlap)</text>
+<line x1="1350" y1="417" x2="1160" y2="417" stroke="#c2410c" stroke-width="6" marker-end="url(#r)"/>
+<text x="1150" y="402" font-size="22" fill="#c2410c" text-anchor="end" font-weight="400">friction μN</text>
+<path d="M1265 245 A120 120 0 0 1 1325 213" fill="none" stroke="#15803d" stroke-width="4" marker-end="url(#g)"/>
+<text x="1255" y="225" font-size="22" fill="#15803d" text-anchor="end" font-weight="400">spin ω builds up</text>
+<text x="1000" y="500" font-size="20" fill="#4b5563" text-anchor="start" font-weight="400">r = 0.2 m · axis along Z (out of page)</text>
+<text x="960" y="575" font-size="28" fill="#1f2937" text-anchor="start" font-weight="700">Centre-of-mass speed (idealised estimate)</text>
+<line x1="1040" y1="960" x2="1840.0" y2="960" stroke="#e5e7eb" stroke-width="1"/>
+<text x="1026" y="967" font-size="20" fill="#1f2937" text-anchor="end" font-weight="400">0</text>
+<line x1="1040" y1="894" x2="1840.0" y2="894" stroke="#e5e7eb" stroke-width="1"/>
+<text x="1026" y="901" font-size="20" fill="#1f2937" text-anchor="end" font-weight="400">1</text>
+<line x1="1040" y1="828" x2="1840.0" y2="828" stroke="#e5e7eb" stroke-width="1"/>
+<text x="1026" y="835" font-size="20" fill="#1f2937" text-anchor="end" font-weight="400">2</text>
+<line x1="1040" y1="762" x2="1840.0" y2="762" stroke="#e5e7eb" stroke-width="1"/>
+<text x="1026" y="769" font-size="20" fill="#1f2937" text-anchor="end" font-weight="400">3</text>
+<line x1="1040" y1="696" x2="1840.0" y2="696" stroke="#e5e7eb" stroke-width="1"/>
+<text x="1026" y="703" font-size="20" fill="#1f2937" text-anchor="end" font-weight="400">4</text>
+<line x1="1040" y1="630" x2="1840.0" y2="630" stroke="#e5e7eb" stroke-width="1"/>
+<text x="1026" y="637" font-size="20" fill="#1f2937" text-anchor="end" font-weight="400">5</text>
+<line x1="1040.0" y1="960" x2="1040.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1040.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">0.0</text>
+<line x1="1140.0" y1="960" x2="1140.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1140.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">0.2</text>
+<line x1="1240.0" y1="960" x2="1240.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1240.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">0.4</text>
+<line x1="1340.0" y1="960" x2="1340.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1340.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">0.6</text>
+<line x1="1440.0" y1="960" x2="1440.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1440.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">0.8</text>
+<line x1="1540.0" y1="960" x2="1540.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1540.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">1.0</text>
+<line x1="1640.0" y1="960" x2="1640.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1640.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">1.2</text>
+<line x1="1740.0" y1="960" x2="1740.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1740.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">1.4</text>
+<line x1="1840.0" y1="960" x2="1840.0" y2="968" stroke="#1f2937" stroke-width="2"/>
+<text x="1840.0" y="994" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="400">1.6</text>
+<line x1="1040" y1="960" x2="1870.0" y2="960" stroke="#1f2937" stroke-width="2" marker-end="url(#k)"/>
+<line x1="1040" y1="960" x2="1040" y2="610.2" stroke="#1f2937" stroke-width="2" marker-end="url(#k)"/>
+<text x="1440.0" y="1035" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="400">time t [s]</text>
+<text x="1054" y="613.5" font-size="22" fill="#1f2937" text-anchor="start" font-weight="400">v [m/s]</text>
+<polyline points="1040,630 1635.2380952380952,865.7142857142857 1840.0,865.7142857142857" fill="none" stroke="#1d4ed8" stroke-width="5"/>
+<circle cx="1635.2380952380952" cy="865.7142857142857" r="7" fill="#1d4ed8"/>
+<polyline points="1040,630 1263.2142857142858,865.7142857142857 1840.0,865.7142857142857" fill="none" stroke="#c2410c" stroke-width="5"/>
+<circle cx="1263.2142857142858" cy="865.7142857142857" r="7" fill="#c2410c"/>
+<text x="1150.0" y="821.4" font-size="22" fill="#c2410c" text-anchor="end" font-weight="700">Obj 1, μ = 0.8</text>
+<text x="1350.0" y="742.2" font-size="22" fill="#1d4ed8" text-anchor="start" font-weight="700">Obj 2, μ = 0.3</text>
+<text x="1840.0" y="847.7142857142857" font-size="22" fill="#1f2937" text-anchor="end" font-weight="400">both roll at ≈ 1.43 m/s</text>
+<text x="1860" y="1068" font-size="18" fill="#6b7280" text-anchor="end" font-weight="400">Estimates assume rigid sliding then pure rolling, no rolling resistance; not simulation output.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozZDYzNTBhNC01NDc0LTQxOWEtYjk2MC1lMDcxNWRiMzk3MDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKo7xTSa/cnqzWovNJDKAtUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiOGU4YzAyYy0wZTZlLTRmYjItYmFiOC0yNGQzZTA2Y2YyN2VscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoXZjxhfq8lpFIrAZ9sl1p8wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggM57xhyXyc2IOJz7yYfQoWKq7wj4mLd4o13w9mUfYBOGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaP1U/iZUEqfT5Vc3JaTns4sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIF+hvBLpt2Yh7Ngui8hpLjjPzBpArsMgQ51sRB3aTcNIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSl1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNkNjM1MGE0LTU0NzQtNDE5YS1iOTYwLWUwNzE1ZGIzOTcwOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU1NjFlYTZhLThiMTEtNGFmMi1hNjMzLTFiMzQ2ZGQ4Njg5YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAznvGHJfJzYg4nPvJh9ChYqrvCPiYt3ijXfD2ZR9gE4aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggLYgsPYuDMU+NBk+SNvfKQEoIB9Sy+TjKxWc1G35M+DOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmpIBl/a/TnmE+YGmTpUUNtFyZ42vvNR1X+npeYxCKNt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOc+flt6SRzUDtQiWWOCLJfJfYcbA1pRt28kvoLGXS/W8HRtpCCZRMlnAeJxA5s+vuhvdJwygUiI1F9ZJALghv8=</c2pa:manifest></metadata></svg>
