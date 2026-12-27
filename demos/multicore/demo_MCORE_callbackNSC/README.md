@@ -1,6 +1,6 @@
 # demo_MCORE_callbackNSC
 
-This Chrono::Multicore demo **[demo_MCORE_callbackNSC](./demo_MCORE_callbackNSC.cpp)** simulates frictional rigid-body contact using the non-smooth contact (NSC) method. Contacts are complementarity constraints rather than penalty springs, giving a cone-constrained problem solved at each $\Delta t = 10^{-3}$ s step by a Barzilai–Borwein (BB) iterative solver.
+This Chrono::Multicore demo **[demo_MCORE_callbackNSC.cpp](./demo_MCORE_callbackNSC.cpp)** simulates frictional rigid-body contact using the non-smooth contact (NSC) method. Contacts are complementarity constraints rather than penalty springs, giving a cone-constrained problem solved at each $\Delta t = 10^{-3}$ s step by a Barzilai–Borwein (BB) iterative solver.
 
 The solver runs in `SLIDING` mode (normal and tangential friction, without rolling or spinning resistance), with at most 500 sliding iterations. A 5 mm collision envelope detects imminent contacts. Zero contact recovery speed suppresses velocity-based correction of existing penetration, avoiding artificial separation impulses at the risk of persistent overlap.
 
