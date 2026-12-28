@@ -12,7 +12,7 @@ $$
 F_t = \min\left(k_t \lVert \mathbf{v}_t \rVert \Delta t + m_{\mathrm{eff}} g_t \lVert \mathbf{v}_t \rVert,\ \mu \lvert F_n \rvert\right)
 $$
 
-Here $\delta$ is overlap, $v_n$ and $\mathbf{v}_t$ are relative velocity components, and $m_{\mathrm{eff}} = m_1 m_2 / (m_1 + m_2)$. Friction opposes slip above a velocity threshold. No rolling or spinning torques are modelled.
+Here $\delta$ is overlap, $v_n$ and $\mathbf{v} _ t$ are relative velocity components, and $m _ {\mathrm{eff}} = m_1 m_2 / (m_1 + m_2)$. Friction opposes slip above a velocity threshold. No rolling or spinning torques are modelled.
 
 A second callback sets $\mu = 0.8$ for $z \le 0$ and $0.3$ for $z > 0$. Box 1 should therefore stop much sooner than Box 2 (ideally after about 1.6 m versus 4.2 m). Contact data and resultant forces are printed every step.
 
