@@ -10,6 +10,7 @@
 
 + [fsi / sph](./demos/fsi/sph/README.md)
 + [fsi / tdpf](./demos/fsi/tdpf/README.md)
++ [mbs](./demos/mbs/README.md)
 + [multicore](./demos/multicore/README.md)
 + [peridynamics](./demos/peridynamics/README.md)
 + [robot](./demos/robot/README.md)
