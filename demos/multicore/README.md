@@ -21,6 +21,46 @@
 <td><img src="./demo_MCORE_callbackSMC/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MCORE_collision_object/README.md">demo_MCORE_collision_object</a></td>
+<td><img src="./demo_MCORE_collision_object/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_cratering/README.md">demo_MCORE_cratering</a></td>
+<td><img src="./demo_MCORE_cratering/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_fluidNSC/README.md">demo_MCORE_fluidNSC</a></td>
+<td><img src="./demo_MCORE_fluidNSC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_force_network/README.md">demo_MCORE_force_network</a></td>
+<td><img src="./demo_MCORE_force_network/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_friction/README.md">demo_MCORE_friction</a></td>
+<td><img src="./demo_MCORE_friction/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_mesh_contact/README.md">demo_MCORE_mesh_contact</a></td>
+<td><img src="./demo_MCORE_mesh_contact/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_mixerNSC/README.md">demo_MCORE_mixerNSC</a></td>
+<td><img src="./demo_MCORE_mixerNSC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_mixerSMC/README.md">demo_MCORE_mixerSMC</a></td>
+<td><img src="./demo_MCORE_mixerSMC/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
