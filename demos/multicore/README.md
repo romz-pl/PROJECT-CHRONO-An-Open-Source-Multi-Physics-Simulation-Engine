@@ -61,6 +61,21 @@
 <td><img src="./demo_MCORE_mixerSMC/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MCORE_motors/README.md">demo_MCORE_motors</a></td>
+<td><img src="./demo_MCORE_motors/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_particlesNSC/README.md">demo_MCORE_particlesNSC</a></td>
+<td><img src="./demo_MCORE_particlesNSC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MCORE_snow/README.md">demo_MCORE_snow</a></td>
+<td><img src="./demo_MCORE_snow/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
