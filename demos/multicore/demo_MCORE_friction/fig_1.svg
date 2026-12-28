@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ak" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#222"/></marker><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="1920" height="1080" fill="#f7f8fa"/>
+<text x="50" y="60" font-size="36" fill="#222" text-anchor="start" font-weight="bold">Rolling and spinning friction: 20 rigid spheres in a walled container</text>
+<text x="50" y="95" font-size="22" fill="#555" text-anchor="start" font-weight="normal">Project Chrono::Multicore · NSC contact · APGD solver · Δt = 0.01 s</text>
+<rect x="40" y="120" width="900" height="930" fill="white" stroke="#ccc"/>
+<text x="65" y="158" font-size="24" fill="#222" text-anchor="start" font-weight="bold">Top view (x–z plane), initial state, to scale</text>
+<rect x="91.0" y="206.0" width="798" height="798" fill="#8d99a6" stroke="none"/>
+<rect x="129.0" y="244.0" width="722" height="722" fill="#eef1f4" stroke="none"/>
+<path d="M246.79999999999998 415.0H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="415.0" r="19.0" fill="#bcd8f5" stroke="#222"/>
+<circle cx="186" cy="415.0" r="19.0" fill="#f9d6b8" stroke="#222"/>
+<text x="269.6" y="408.0" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.000</text>
+<text x="148" y="420.0" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">0</text>
+<path d="M246.79999999999998 462.5H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="462.5" r="19.0" fill="#a1c9f1" stroke="#222"/>
+<circle cx="186" cy="462.5" r="19.0" fill="#f6c69b" stroke="#222"/>
+<text x="269.6" y="455.5" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.005</text>
+<text x="148" y="467.5" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">1</text>
+<path d="M246.79999999999998 510.0H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="510.0" r="19.0" fill="#86baed" stroke="#222"/>
+<circle cx="186" cy="510.0" r="19.0" fill="#f4b67f" stroke="#222"/>
+<text x="269.6" y="503.0" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.010</text>
+<text x="148" y="515.0" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">2</text>
+<path d="M246.79999999999998 557.5H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="557.5" r="19.0" fill="#6baae9" stroke="#222"/>
+<circle cx="186" cy="557.5" r="19.0" fill="#f2a663" stroke="#222"/>
+<text x="269.6" y="550.5" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.015</text>
+<text x="148" y="562.5" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">3</text>
+<path d="M246.79999999999998 605.0H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="605.0" r="19.0" fill="#509be6" stroke="#222"/>
+<circle cx="186" cy="605.0" r="19.0" fill="#f09547" stroke="#222"/>
+<text x="269.6" y="598.0" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.020</text>
+<text x="148" y="610.0" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">4</text>
+<path d="M246.79999999999998 652.5H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="652.5" r="19.0" fill="#368ce2" stroke="#222"/>
+<circle cx="186" cy="652.5" r="19.0" fill="#ed852a" stroke="#222"/>
+<text x="269.6" y="645.5" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.025</text>
+<text x="148" y="657.5" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">5</text>
+<path d="M246.79999999999998 700.0H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="700.0" r="19.0" fill="#1f7cda" stroke="#222"/>
+<circle cx="186" cy="700.0" r="19.0" fill="#e77512" stroke="#222"/>
+<text x="269.6" y="693.0" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.030</text>
+<text x="148" y="705.0" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">6</text>
+<path d="M246.79999999999998 747.5H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="747.5" r="19.0" fill="#1b6dbf" stroke="#222"/>
+<circle cx="186" cy="747.5" r="19.0" fill="#ca6710" stroke="#222"/>
+<text x="269.6" y="740.5" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.035</text>
+<text x="148" y="752.5" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">7</text>
+<path d="M246.79999999999998 795.0H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="795.0" r="19.0" fill="#175ea5" stroke="#222"/>
+<circle cx="186" cy="795.0" r="19.0" fill="#ae590e" stroke="#222"/>
+<text x="269.6" y="788.0" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.040</text>
+<text x="148" y="800.0" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">8</text>
+<path d="M246.79999999999998 842.5H824.4000000000001" fill="none" stroke="#222" stroke-width="1.5" stroke-dasharray="7 7" marker-end="url(#ak)"/>
+<circle cx="224" cy="842.5" r="19.0" fill="#134f8a" stroke="#222"/>
+<circle cx="186" cy="842.5" r="19.0" fill="#924a0b" stroke="#222"/>
+<text x="269.6" y="835.5" font-size="15" fill="#222" text-anchor="start" font-weight="normal">μr = 0.045</text>
+<text x="148" y="847.5" font-size="15" fill="#222" text-anchor="middle" font-weight="normal">9</text>
+<text x="528" y="327.6" font-size="21" fill="#222" text-anchor="middle" font-weight="normal">Rolling spheres (blue): v₀ = 5 m/s along +x</text>
+<text x="528" y="358.0" font-size="21" fill="#222" text-anchor="middle" font-weight="normal">Spinning spheres (orange): ω₀ = 20 rad/s about +y</text>
+<text x="414" y="931.8" font-size="20" fill="#555" text-anchor="middle" font-weight="normal">Darker shade = higher friction (index i = 0…9)</text>
+<path d="M680 871h90" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="780" y="878" font-size="22" fill="#222" text-anchor="start" font-weight="normal">x</text>
+<path d="M680 871v60" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="694" y="933" font-size="22" fill="#222" text-anchor="start" font-weight="normal">z</text>
+<rect x="970" y="120" width="910" height="370" fill="white" stroke="#ccc"/>
+<text x="995" y="158" font-size="24" fill="#222" text-anchor="start" font-weight="bold">Side view (x–y plane): gravity along −y</text>
+<rect x="984.0" y="401.0" width="882" height="42" fill="#8d99a6" stroke="none"/>
+<rect x="984.0" y="338" width="42" height="63.0" fill="#8d99a6" stroke="none"/>
+<rect x="1824.0" y="338" width="42" height="63.0" fill="#8d99a6" stroke="none"/>
+<circle cx="1131" cy="380" r="21" fill="#1f7cda" stroke="#222"/>
+<circle cx="1089" cy="338" r="21" fill="#e77512" stroke="#222"/>
+<circle cx="1089" cy="380" r="21" fill="none" stroke="#222" stroke-dasharray="5 5"/>
+<path d="M1055.4 342.2V375.8" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="" marker-end="url(#ag)"/>
+<text x="1118.4" y="314.9" font-size="20" fill="#222" text-anchor="start" font-weight="normal">1 m drop (≈ 0.45 s)</text>
+<path d="M1156.2 380H1257" fill="none" stroke="#c0392b" stroke-width="4" stroke-dasharray="" marker-end="url(#ag)"/>
+<text x="1265.4" y="387" font-size="20" fill="#222" text-anchor="start" font-weight="normal">v₀ = 5 m/s, ω₀ = 10 rad/s (pure rolling)</text>
+<path d="M1635 291.8v70" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1650" y="325.4" font-size="20" fill="#222" text-anchor="start" font-weight="normal">g = 9.81 m/s²</text>
+<text x="995" y="465" font-size="20" fill="#555" text-anchor="start" font-weight="normal">Sphere: r = 0.5 m, ρ = 1000 kg/m³, m ≈ 524 kg, I = 2/5 mr² ≈ 52 kg·m²</text>
+<rect x="970" y="510" width="450" height="330" fill="white" stroke="#ccc"/>
+<text x="992" y="548" font-size="24" fill="#222" text-anchor="start" font-weight="bold">Rolling resistance</text>
+<rect x="1010" y="740" width="370" height="14" fill="#8d99a6" stroke="none"/>
+<circle cx="1195" cy="660" r="80" fill="#6baae9" stroke="#222"/>
+<path d="M1195 660v68" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="" marker-end="url(#ag)"/>
+<text x="1290" y="690" font-size="17" fill="#222" text-anchor="start" font-weight="normal">mg (weight, down)</text>
+<path d="M1195 740v-55" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1010" y="690" font-size="17" fill="#222" text-anchor="start" font-weight="normal">N (normal, up)</text>
+<rect x="1430" y="510" width="450" height="330" fill="white" stroke="#ccc"/>
+<text x="1452" y="548" font-size="24" fill="#222" text-anchor="start" font-weight="bold">Spinning resistance</text>
+<rect x="1470" y="740" width="370" height="14" fill="#8d99a6" stroke="none"/>
+<circle cx="1655" cy="660" r="80" fill="#f2a663" stroke="#222"/>
+<path d="M1655 660v68" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="" marker-end="url(#ag)"/>
+<text x="1750" y="690" font-size="17" fill="#222" text-anchor="start" font-weight="normal">mg (weight, down)</text>
+<path d="M1655 740v-55" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1470" y="690" font-size="17" fill="#222" text-anchor="start" font-weight="normal">N (normal, up)</text>
+<path d="M1195 660h150" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1330" y="645" font-size="22" fill="#222" text-anchor="start" font-weight="normal">v</text>
+<path d="M1150 620A85 85 0 0 1 1255 585" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1265" y="590" font-size="22" fill="#222" text-anchor="start" font-weight="normal">ω</text>
+<path d="M1275 718A75 40 0 0 1 1180 735" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="" marker-end="url(#ag)"/>
+<text x="1285" y="718" font-size="22" fill="#c0392b" text-anchor="start" font-weight="normal">Tr</text>
+<path d="M1760 640V575" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1772" y="590" font-size="18" fill="#222" text-anchor="start" font-weight="normal">y axis</text>
+<path d="M1590 615A70 22 0 0 0 1720 615" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="" marker-end="url(#ak)"/>
+<text x="1730" y="615" font-size="22" fill="#222" text-anchor="start" font-weight="normal">ω</text>
+<path d="M1715 705A65 18 0 0 0 1595 705" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="" marker-end="url(#ag)"/>
+<text x="1725" y="710" font-size="22" fill="#c0392b" text-anchor="start" font-weight="normal">Ts</text>
+<text x="995" y="790" font-size="21" fill="#222" text-anchor="start" font-weight="normal">Tr ≤ μr N, opposes rolling</text>
+<text x="995" y="822" font-size="21" fill="#222" text-anchor="start" font-weight="normal">a = 5gμr / 7r  (ideal pure rolling)</text>
+<text x="1455" y="790" font-size="21" fill="#222" text-anchor="start" font-weight="normal">Ts ≤ μs N, opposes spin</text>
+<text x="1455" y="822" font-size="21" fill="#222" text-anchor="start" font-weight="normal">dω/dt = −5gμs / 2r²  (after landing)</text>
+<rect x="970" y="860" width="910" height="190" fill="white" stroke="#ccc"/>
+<text x="995" y="898" font-size="24" fill="#222" text-anchor="start" font-weight="bold">Ideal rigid-body estimates (hand-derived, not simulation output)</text>
+<text x="995" y="940" font-size="21" fill="#222" text-anchor="start" font-weight="normal">Rolling: even at μr = 0.045 the stopping distance is ≈ 19.8 m, more than the</text>
+<text x="995" y="970" font-size="21" fill="#222" text-anchor="start" font-weight="normal">16 m to the far wall, so all ten should reach it.</text>
+<text x="995" y="1010" font-size="21" fill="#222" text-anchor="start" font-weight="normal">Spinning (μs = 0.002 i): i = 9 stops after ≈ 11 s, i = 1 after ≈ 102 s,</text>
+<text x="995" y="1040" font-size="21" fill="#222" text-anchor="start" font-weight="normal">i = 0 keeps spinning.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNGI5ZGFkNC04MDJjLTQxMjktOGE0Yy1hOGM3NGI3MjUwZTQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJTxzynmYuLhIJX3WFCZ098AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxZTU5NjBmYy1jNzk3LTRmNGEtYTcxYy02NTRhM2Q5YjBkNThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNogpJFGso6iZfIkdxhdJ+piwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggP72/IzjrqMKmvC1P0VllQzM26+zxkFsF3dV2Oz6+a8ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCwfkclNvmrcMjqXawA2qPAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIB30DDQT0IOzrw2eSCJf6jdDnXXmHm7a3MMR70O4/1qMZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTLkZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI0YjlkYWQ0LTgwMmMtNDEyOS04YTRjLWE4Yzc0YjcyNTBlNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRhNWMxOTA2LWViNzUtNGFhMS1iMWU0LTQ3YmQ0NjFmZWE4MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA/vb8jOOuowqa8LU/RWWVDMzbr7PGQWwXd1XY7Pr5rx6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggzvOuAhsN7LjcBtrIaiBm5g3+FBQWQVUT6bMbYMKbVkOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggG7C8IgCKX+blci5OMt/FrdundImYov2dL9xdwAcuYiR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK6n6TdI0Ad8t5COKdXQrZRVUa0HMBlWIbex6Grr8ebjH+wyyXhM/Z+DKGTyI5o8fUckBGLn/ExMWO+C5syF8L8=</c2pa:manifest></metadata></svg>
