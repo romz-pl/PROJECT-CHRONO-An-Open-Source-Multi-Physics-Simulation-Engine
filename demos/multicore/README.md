@@ -32,6 +32,11 @@
 </tr>
 
 <tr>
+<td><a href="./demo_MCORE_custom_collision/README.md">demo_MCORE_custom_collision</a></td>
+<td><img src="./demo_MCORE_custom_collision/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
 <td><a href="./demo_MCORE_fluidNSC/README.md">demo_MCORE_fluidNSC</a></td>
 <td><img src="./demo_MCORE_fluidNSC/fig_1.svg" width="40%"></td>
 </tr>
