@@ -6,7 +6,16 @@
 
 <img src="./demos/robot/curiosity/demo_ROBOT_Curiosity_Rigid/fig_1.svg" width="50%">
 
+## Demos
 
++ [fsi / sph](./demos/fsi/sph/README.md)
++ [fsi / tdpf](./demos/fsi/tdpf/README.md)
++ [multicore](./demos/multicore/README.md)
++ [peridynamics](./demos/peridynamics/README.md)
++ [robot](./demos/robot/README.md)
+
+
+## Overview
 
 **[Project Chrono](https://projectchrono.org/)** is an open-source simulation platform for modeling the motion and interaction of mechanical systems, including rigid and flexible bodies, fluids, granular materials, and sensors. It is written primarily in C++ with Python bindings, released under a permissive BSD-3-Clause license, and developed mainly by the Simulation-Based Engineering Laboratory at the University of Wisconsin–Madison, with contributions from academic, government, and industry partners. The project aims to give engineers and researchers a free, extensible alternative to commercial multibody and multiphysics tools, and it is widely used in vehicle dynamics, robotics, and granular mechanics. Details of the current release may have changed, so check projectchrono.org and the **[GitHub repository](https://github.com/projectchrono)** for the latest version.
 
