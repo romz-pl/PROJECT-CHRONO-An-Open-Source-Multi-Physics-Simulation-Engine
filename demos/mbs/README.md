@@ -61,6 +61,46 @@
 <td><img src="./demo_MBS_collision_trimesh/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_convergence/README.md">demo_MBS_convergence</a></td>
+<td><img src="./demo_MBS_convergence/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_convex_decomp/README.md">demo_MBS_convex_decomp</a></td>
+<td><img src="./demo_MBS_convex_decomp/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_conveyor/README.md">demo_MBS_conveyor</a></td>
+<td><img src="./demo_MBS_conveyor/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_crank/README.md">demo_MBS_crank</a></td>
+<td><img src="./demo_MBS_crank/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_custom_collision/README.md">demo_MBS_custom_collision</a></td>
+<td><img src="./demo_MBS_custom_collision/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_custom_contact/README.md">demo_MBS_custom_contact</a></td>
+<td><img src="./demo_MBS_custom_contact/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_earthquake/README.md">demo_MBS_earthquake</a></td>
+<td><img src="./demo_MBS_earthquake/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_emit_cluster/README.md">demo_MBS_emit_cluster</a></td>
+<td><img src="./demo_MBS_emit_cluster/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
