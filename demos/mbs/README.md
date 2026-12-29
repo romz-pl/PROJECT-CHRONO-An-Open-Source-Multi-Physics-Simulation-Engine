@@ -21,6 +21,46 @@
 <td><img src="./demo_MBS_callbackSMC/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_cam/README.md">demo_MBS_cam</a></td>
+<td><img src="./demo_MBS_cam/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_checkpoint/README.md">demo_MBS_checkpoint</a></td>
+<td><img src="./demo_MBS_checkpoint/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_cohesion/README.md">demo_MBS_cohesion</a></td>
+<td><img src="./demo_MBS_cohesion/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_collision_2d/README.md">demo_MBS_collision_2d</a></td>
+<td><img src="./demo_MBS_collision_2d/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_collisionNSC/README.md">demo_MBS_collisionNSC</a></td>
+<td><img src="./demo_MBS_collisionNSC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_collisionSMC/README.md">demo_MBS_collisionSMC</a></td>
+<td><img src="./demo_MBS_collisionSMC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_collision_object/README.md">demo_MBS_collision_object</a></td>
+<td><img src="./demo_MBS_collision_object/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_collision_trimesh/README.md">demo_MBS_collision_trimesh</a></td>
+<td><img src="./demo_MBS_collision_trimesh/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
