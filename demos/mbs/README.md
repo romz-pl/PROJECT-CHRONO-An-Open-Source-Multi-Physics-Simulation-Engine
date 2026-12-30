@@ -101,6 +101,51 @@
 <td><img src="./demo_MBS_emit_cluster/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_emit_processor/README.md">demo_MBS_emit_processor</a></td>
+<td><img src="./demo_MBS_emit_processor/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_emitter/README.md">demo_MBS_emitter</a></td>
+<td><img src="./demo_MBS_emitter/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_external_DAE/README.md">demo_MBS_external_DAE</a></td>
+<td><img src="./demo_MBS_external_DAE/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_external_ODE/README.md">demo_MBS_external_ODE</a></td>
+<td><img src="./demo_MBS_external_ODE/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_feeder/README.md">demo_MBS_feeder</a></td>
+<td><img src="./demo_MBS_feeder/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_forklift/README.md">demo_MBS_forklift</a></td>
+<td><img src="./demo_MBS_forklift/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_fourbar/README.md">demo_MBS_fourbar</a></td>
+<td><img src="./demo_MBS_fourbar/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_friction/README.md">demo_MBS_friction</a></td>
+<td><img src="./demo_MBS_friction/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_gears/README.md">demo_MBS_gears</a></td>
+<td><img src="./demo_MBS_gears/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
