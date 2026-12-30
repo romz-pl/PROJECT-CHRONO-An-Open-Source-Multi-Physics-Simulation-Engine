@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d84315"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#263238"/></marker></defs>
+<rect width="1920" height="1080" fill="#f7f9fc"/>
+<text x="60.0" y="58.0" font-size="36" text-anchor="start" fill="#263238" font-weight="bold">Rolling and spinning friction: 20 rigid spheres in a box</text>
+<text x="60.0" y="92.0" font-size="20" text-anchor="start" fill="#263238" font-weight="normal">Project Chrono · non-smooth contact (NSC) · APGD solver, 100 iterations · Δt = 5 ms · R = 0.5 m · ρ = 1000 kg/m³ · sliding μ = 0.4</text>
+<text x="510.0" y="138.0" font-size="24" text-anchor="middle" fill="#263238" font-weight="bold">Top view (x–z plane), initial state</text>
+<rect x="110.0" y="190.0" width="800.0" height="800.0" fill="#dbe9f8" stroke="none"/>
+<rect x="90.0" y="170.2" width="40.0" height="839.6" fill="#607d8b" stroke="none"/>
+<rect x="890.0" y="170.2" width="40.0" height="839.6" fill="#607d8b" stroke="none"/>
+<rect x="90.2" y="170.0" width="839.6" height="40.0" fill="#607d8b" stroke="none"/>
+<rect x="90.2" y="970.0" width="839.6" height="40.0" fill="#607d8b" stroke="none"/>
+<line x1="250.0" y1="390.0" x2="868.0" y2="390.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="390.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="390.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,390.0 A11 11 0 1 1 190,401.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="395.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">0</text>
+<line x1="250.0" y1="440.0" x2="868.0" y2="440.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="440.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="440.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,440.0 A11 11 0 1 1 190,451.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="445.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">1</text>
+<line x1="250.0" y1="490.0" x2="868.0" y2="490.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="490.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="490.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,490.0 A11 11 0 1 1 190,501.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="495.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">2</text>
+<line x1="250.0" y1="540.0" x2="868.0" y2="540.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="540.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="540.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,540.0 A11 11 0 1 1 190,551.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="545.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">3</text>
+<line x1="250.0" y1="590.0" x2="868.0" y2="590.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="590.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="590.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,590.0 A11 11 0 1 1 190,601.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="595.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">4</text>
+<line x1="250.0" y1="640.0" x2="868.0" y2="640.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="640.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="640.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,640.0 A11 11 0 1 1 190,651.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="645.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">5</text>
+<line x1="250.0" y1="690.0" x2="868.0" y2="690.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="690.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="690.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,690.0 A11 11 0 1 1 190,701.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="695.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">6</text>
+<line x1="250.0" y1="740.0" x2="868.0" y2="740.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="740.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="740.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,740.0 A11 11 0 1 1 190,751.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="745.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">7</text>
+<line x1="250.0" y1="790.0" x2="868.0" y2="790.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="790.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="790.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,790.0 A11 11 0 1 1 190,801.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="795.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">8</text>
+<line x1="250.0" y1="840.0" x2="868.0" y2="840.0" stroke="#1565c0" stroke-width="2.5" marker-end="url(#b)"/>
+<circle cx="230.0" cy="840.0" r="20" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<circle cx="190.0" cy="840.0" r="20" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<path d="M179,840.0 A11 11 0 1 1 190,851.0" fill="none" stroke="#263238" stroke-width="2" marker-end="url(#k)"/>
+<text x="230.0" y="845.0" font-size="14" text-anchor="middle" fill="#263238" font-weight="normal">9</text>
+<text x="550.0" y="326.0" font-size="20" text-anchor="middle" fill="#1565c0" font-weight="bold">Rolling spheres (blue): v₀ = 5 m/s, ω₀ = 10 rad/s</text>
+<text x="550.0" y="290.0" font-size="20" text-anchor="middle" fill="#d84315" font-weight="bold">Spinning spheres (orange): ω₀ = 20 rad/s, vertical axis</text>
+<text x="510.0" y="894.0" font-size="20" text-anchor="middle" fill="#263238" font-weight="normal">Friction coefficient grows with index i = 0 … 9 (downwards)</text>
+<line x1="750.0" y1="926.0" x2="830.0" y2="926.0" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="842.0" y="932.0" font-size="20" text-anchor="start" fill="#263238" font-weight="normal">x</text>
+<line x1="750.0" y1="926.0" x2="750.0" y2="962.0" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="732.0" y="962.0" font-size="20" text-anchor="start" fill="#263238" font-weight="normal">z</text>
+<text x="1440.0" y="138.0" font-size="24" text-anchor="middle" fill="#263238" font-weight="bold">Side view (x–y plane)</text>
+<rect x="1000.0" y="322.0" width="880.0" height="44.0" fill="#607d8b" stroke="none"/>
+<rect x="978.0" y="256.0" width="44.0" height="88.0" fill="#607d8b" stroke="none"/>
+<rect x="1858.0" y="256.0" width="44.0" height="88.0" fill="#607d8b" stroke="none"/>
+<circle cx="1088.0" cy="256.0" r="22" fill="#ffab91" stroke="#d84315" stroke-width="2"/>
+<circle cx="1132.0" cy="300.0" r="22" fill="#90caf9" stroke="#1565c0" stroke-width="2"/>
+<line x1="1088.0" y1="190.0" x2="1088.0" y2="229.6" stroke="#263238" stroke-width="2" stroke-dasharray="5 4"/>
+<ellipse cx="1088" cy="209.8" rx="24" ry="8" fill="none" stroke="#d84315" stroke-width="2.5" marker-end="url(#r)" stroke-dasharray="110 25"/>
+<line x1="1056.0" y1="273.6" x2="1056.0" y2="313.2" stroke="#d84315" stroke-width="3" marker-end="url(#r)"/>
+<text x="1132.0" y="216.4" font-size="18" text-anchor="start" fill="#d84315" font-weight="normal">spinning spheres start 1 m above the floor and drop</text>
+<line x1="1158.4" y1="300.0" x2="1286.0" y2="300.0" stroke="#1565c0" stroke-width="3" marker-end="url(#b)"/>
+<text x="1299.2" y="306.0" font-size="20" text-anchor="start" fill="#1565c0" font-weight="normal">v₀</text>
+<line x1="1660.0" y1="212.0" x2="1660.0" y2="264.8" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="1672.0" y="242.8" font-size="18" text-anchor="start" fill="#263238" font-weight="normal">g = 9.81 m/s²</text>
+<rect x="990.0" y="390.0" width="440.0" height="300.0" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="1210.0" y="424.0" font-size="22" text-anchor="middle" fill="#1565c0" font-weight="bold">Rolling friction</text>
+<line x1="1040.0" y1="602.0" x2="1380.0" y2="602.0" stroke="#607d8b" stroke-width="5"/>
+<circle cx="1190.0" cy="530.0" r="70" fill="#eef3f8" stroke="#1565c0" stroke-width="2"/>
+<line x1="1190.0" y1="530.0" x2="1190.0" y2="648.0" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="1200.0" y="648.0" font-size="18" text-anchor="start" fill="#263238" font-weight="normal">mg</text>
+<line x1="1208.0" y1="600.0" x2="1208.0" y2="480.0" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="1216.0" y="492.0" font-size="18" text-anchor="start" fill="#263238" font-weight="normal">N</text>
+<line x1="1265.0" y1="530.0" x2="1360.0" y2="530.0" stroke="#1565c0" stroke-width="3" marker-end="url(#b)"/>
+<text x="1315.0" y="520.0" font-size="20" text-anchor="start" fill="#1565c0" font-weight="normal">v</text>
+<path d="M1145,500 A54 54 0 0 1 1190,476" fill="none" stroke="#1565c0" stroke-width="3" marker-end="url(#b)"/>
+<text x="1130.0" y="488.0" font-size="22" text-anchor="start" fill="#1565c0" font-weight="normal">ω</text>
+<text x="1210.0" y="675.0" font-size="20" text-anchor="middle" fill="#263238" font-weight="normal">Resisting torque:  Mᵣ ≤ μᵣ N</text>
+<rect x="1450.0" y="390.0" width="440.0" height="300.0" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="1670.0" y="424.0" font-size="22" text-anchor="middle" fill="#d84315" font-weight="bold">Spinning friction</text>
+<line x1="1500.0" y1="602.0" x2="1840.0" y2="602.0" stroke="#607d8b" stroke-width="5"/>
+<circle cx="1650.0" cy="530.0" r="70" fill="#eef3f8" stroke="#d84315" stroke-width="2"/>
+<line x1="1650.0" y1="530.0" x2="1650.0" y2="648.0" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="1660.0" y="648.0" font-size="18" text-anchor="start" fill="#263238" font-weight="normal">mg</text>
+<line x1="1668.0" y1="600.0" x2="1668.0" y2="480.0" stroke="#263238" stroke-width="3" marker-end="url(#k)"/>
+<text x="1676.0" y="492.0" font-size="18" text-anchor="start" fill="#263238" font-weight="normal">N</text>
+<line x1="1650.0" y1="530.0" x2="1650.0" y2="442.0" stroke="#d84315" stroke-width="3" marker-end="url(#r)"/>
+<text x="1620.0" y="455.0" font-size="22" text-anchor="start" fill="#d84315" font-weight="normal">ω</text>
+<path d="M1598,545 A52 18 0 0 0 1702,545" fill="none" stroke="#d84315" stroke-width="3" marker-end="url(#r)"/>
+<text x="1670.0" y="675.0" font-size="20" text-anchor="middle" fill="#263238" font-weight="normal">Resisting torque ≤ spinning coefficient × N</text>
+<rect x="990.0" y="710.0" width="900.0" height="320.0" fill="#ffffff" stroke="#cfd8dc"/>
+<text x="1440.0" y="745.0" font-size="22" text-anchor="middle" fill="#263238" font-weight="bold">Ideal rigid-body estimates (not simulation output)</text>
+<text x="1040.0" y="780.0" font-size="18" text-anchor="start" fill="#263238" font-weight="bold">i</text>
+<text x="1160.0" y="780.0" font-size="18" text-anchor="start" fill="#263238" font-weight="bold">μᵣ (m)</text>
+<text x="1350.0" y="780.0" font-size="18" text-anchor="start" fill="#263238" font-weight="bold">speed at wall (m/s)</text>
+<text x="1580.0" y="780.0" font-size="18" text-anchor="start" fill="#263238" font-weight="bold">μ<tspan font-size='13' dy='4'>s</tspan><tspan dy='-4'>&#8203;</tspan> (m)</text>
+<text x="1700.0" y="780.0" font-size="18" text-anchor="start" fill="#263238" font-weight="bold">spin stop time (s)</text>
+<text x="1040.0" y="805.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0</text>
+<text x="1160.0" y="805.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.000</text>
+<text x="1350.0" y="805.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">5.00</text>
+<text x="1580.0" y="805.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.000</text>
+<text x="1700.0" y="805.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">no decay</text>
+<text x="1040.0" y="826.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">1</text>
+<text x="1160.0" y="826.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.005</text>
+<text x="1350.0" y="826.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">4.77</text>
+<text x="1580.0" y="826.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.002</text>
+<text x="1700.0" y="826.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">101.9</text>
+<text x="1040.0" y="847.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">2</text>
+<text x="1160.0" y="847.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.010</text>
+<text x="1350.0" y="847.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">4.53</text>
+<text x="1580.0" y="847.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.004</text>
+<text x="1700.0" y="847.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">51.0</text>
+<text x="1040.0" y="868.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">3</text>
+<text x="1160.0" y="868.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.015</text>
+<text x="1350.0" y="868.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">4.27</text>
+<text x="1580.0" y="868.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.006</text>
+<text x="1700.0" y="868.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">34.0</text>
+<text x="1040.0" y="889.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">4</text>
+<text x="1160.0" y="889.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.020</text>
+<text x="1350.0" y="889.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">4.00</text>
+<text x="1580.0" y="889.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.008</text>
+<text x="1700.0" y="889.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">25.5</text>
+<text x="1040.0" y="910.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">5</text>
+<text x="1160.0" y="910.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.025</text>
+<text x="1350.0" y="910.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">3.71</text>
+<text x="1580.0" y="910.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.010</text>
+<text x="1700.0" y="910.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">20.4</text>
+<text x="1040.0" y="931.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">6</text>
+<text x="1160.0" y="931.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.030</text>
+<text x="1350.0" y="931.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">3.40</text>
+<text x="1580.0" y="931.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.012</text>
+<text x="1700.0" y="931.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">17.0</text>
+<text x="1040.0" y="952.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">7</text>
+<text x="1160.0" y="952.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.035</text>
+<text x="1350.0" y="952.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">3.05</text>
+<text x="1580.0" y="952.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.014</text>
+<text x="1700.0" y="952.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">14.6</text>
+<text x="1040.0" y="973.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">8</text>
+<text x="1160.0" y="973.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.040</text>
+<text x="1350.0" y="973.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">2.66</text>
+<text x="1580.0" y="973.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.016</text>
+<text x="1700.0" y="973.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">12.7</text>
+<text x="1040.0" y="994.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">9</text>
+<text x="1160.0" y="994.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.045</text>
+<text x="1350.0" y="994.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">2.20</text>
+<text x="1580.0" y="994.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">0.018</text>
+<text x="1700.0" y="994.0" font-size="17" text-anchor="start" fill="#263238" font-weight="normal">11.3</text>
+<text x="1440.0" y="1055.0" font-size="18" text-anchor="middle" fill="#263238" font-weight="normal">Arrows show the initial direction of travel; all rolling spheres are predicted to reach the far wall.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmYWRhZTliNC1iOGQzLTRlMzAtYmVlZi02ZmRhMzQ4YjI0ODMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOjcva9o3v9gEQ39u9qZBJYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNmE2Njk2ZC04NWYwLTQ2MmItOWJhZC03N2FmZGEwMWMyMDNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorol+dhtvlUsWU8UBKLYH1QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqvi+Ib2lBo0vha7iuYPCf90lfbBWWyYmTtS+ctgAaA2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFS6MT9gstRFMkqbXibDxJUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAbktkE4hMkPtfk2bWxBAaWX+zfGJaibnAEsrbHte36EZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUicZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZhZGFlOWI0LWI4ZDMtNGUzMC1iZWVmLTZmZGEzNDhiMjQ4My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjljZWI1NDdmLTViMzMtNDA3MC04ZTEwLWRiNjMzMjQ3MWI3Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCq+L4hvaUGjS+FruK5g8J/3SV9sFZbJiZO1L5y2ABoDaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+swrGwHEf6L5Ud+j39Osme6WGfKdF5DMm+xLw6QHz9miY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/LWVHJ3HFR+WB6MMyNRfuHcUUHhNpWHn6UY0VkDHqx50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKWPnVSK68VPbfBX53fee6vYe+3hgi+28lqoMoXxPkl7ufXDIt5zNNrDeWUU0YFpjGxltPF67Pnm4cUYJZvAt38=</c2pa:manifest></metadata></svg>
