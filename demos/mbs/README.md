@@ -146,6 +146,41 @@
 <td><img src="./demo_MBS_gears/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_hydraulic_actuator/README.md">demo_MBS_hydraulic_actuator</a></td>
+<td><img src="./demo_MBS_hydraulic_actuator/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_hydraulic_crane/README.md">demo_MBS_hydraulic_crane</a></td>
+<td><img src="./demo_MBS_hydraulic_crane/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_hydraulic_crane_cosim/README.md">demo_MBS_hydraulic_crane_cosim</a></td>
+<td><img src="./demo_MBS_hydraulic_crane_cosim/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_imposed_motion/README.md">demo_MBS_imposed_motion</a></td>
+<td><img src="./demo_MBS_imposed_motion/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_inverted_pendulum/README.md">demo_MBS_inverted_pendulum</a></td>
+<td><img src="./demo_MBS_inverted_pendulum/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_joint_lock/README.md">demo_MBS_joint_lock</a></td>
+<td><img src="./demo_MBS_joint_lock/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_link_bushing/README.md">demo_MBS_link_bushing</a></td>
+<td><img src="./demo_MBS_link_bushing/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
