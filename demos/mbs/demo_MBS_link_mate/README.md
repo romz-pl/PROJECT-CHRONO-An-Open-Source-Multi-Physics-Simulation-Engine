@@ -14,7 +14,19 @@ where $T_0$ is the mean horizontal reaction and $\mu$ the mass per unit length.
 **Modal analysis.** The linearised constrained system is cast as a generalised eigenproblem $Av = \lambda Ev$:
 
 $$
-A = \begin{bmatrix} 0 & I & 0 \\ -K & -R & -C_q^T \\ -C_q & 0 & 0 \end{bmatrix}, \qquad E = \begin{bmatrix} I & 0 & 0 \\ 0 & M & 0 \\ 0 & 0 & 0 \end{bmatrix}
+A = 
+\begin{bmatrix} 
+0 & I & 0 \\ 
+-K & -R & -C_q^T \\ 
+-C_q & 0 & 0 
+\end{bmatrix}, 
+\qquad 
+E = 
+\begin{bmatrix} 
+I & 0 & 0 \\ 
+0 & M & 0 \\ 
+0 & 0 & 0 
+\end{bmatrix}
 $$
 
 It is solved densely with Eigen's QZ-based solver. Infinite or very large eigenvalues are discarded, and the rest are sorted by imaginary part. The pendulum's theoretical frequency, $\sqrt{g/L}$, is printed for comparison.
