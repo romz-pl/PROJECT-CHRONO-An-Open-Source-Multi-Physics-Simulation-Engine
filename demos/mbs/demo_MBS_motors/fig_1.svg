@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, sans-serif" fill="#1f2933" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="1920" height="1080" fill="#f7f9fb"/>
+<text x="960" y="48" font-size="34" font-weight="bold" text-anchor="middle">Project Chrono motors demo: the physical system</text>
+<text x="960" y="80" font-size="20" font-weight="normal" text-anchor="middle">Multibody dynamics under gravity, Δt = 1 ms. Schematic, not to scale.</text>
+<text x="40" y="130" font-size="24" font-weight="bold" text-anchor="start">A. Rotational motors (rotor bar on fixed stator)</text>
+<text x="700" y="130" font-size="24" font-weight="bold" text-anchor="start">B. Linear motors (slider on fixed guide, with a free obstacle)</text>
+<rect x="40" y="150" width="620" height="155" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="130" cy="228" r="55" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="130" y="220" width="105" height="16" fill="#a89a12" stroke="#1f2933"/>
+<circle cx="130" cy="228" r="6"/>
+<path d="M205 205 A80 80 0 0 0 150 158" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="270" y="210" font-size="23" font-weight="bold" text-anchor="start">A1 Speed</text>
+<text x="270" y="245" font-size="19" font-weight="normal" text-anchor="start">ω = π/2 rad/s</text>
+<rect x="40" y="320" width="620" height="155" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="130" cy="398" r="55" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="130" y="390" width="105" height="16" fill="#a89a12" stroke="#1f2933"/>
+<circle cx="130" cy="398" r="6"/>
+<path d="M205 375 A80 80 0 0 0 150 328" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="270" y="380" font-size="23" font-weight="bold" text-anchor="start">A2 Angle</text>
+<text x="270" y="415" font-size="19" font-weight="normal" text-anchor="start">θ(t): sine, amplitude π, 0.05 Hz</text>
+<rect x="40" y="490" width="620" height="155" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="130" cy="568" r="55" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="130" y="560" width="105" height="16" fill="#a89a12" stroke="#1f2933"/>
+<circle cx="130" cy="568" r="6"/>
+<path d="M205 545 A80 80 0 0 0 150 498" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="270" y="550" font-size="23" font-weight="bold" text-anchor="start">A3 Torque</text>
+<text x="270" y="585" font-size="19" font-weight="normal" text-anchor="start">T(t): sine, 160 N·m, 2 Hz</text>
+<rect x="40" y="660" width="620" height="155" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="130" cy="738" r="55" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="130" y="730" width="105" height="16" fill="#a89a12" stroke="#1f2933"/>
+<circle cx="130" cy="738" r="6"/>
+<path d="M205 715 A80 80 0 0 0 150 668" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="270" y="720" font-size="23" font-weight="bold" text-anchor="start">A4 Induction torque</text>
+<text x="270" y="755" font-size="19" font-weight="normal" text-anchor="start">T(slip) − 5ω, synchronous 6 rad/s</text>
+<rect x="40" y="830" width="620" height="155" fill="#ffffff" stroke="#1f2933"/>
+<circle cx="130" cy="908" r="55" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="130" y="900" width="105" height="16" fill="#a89a12" stroke="#1f2933"/>
+<circle cx="130" cy="908" r="6"/>
+<path d="M205 885 A80 80 0 0 0 150 838" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="270" y="890" font-size="23" font-weight="bold" text-anchor="start">A5 Driveline</text>
+<text x="270" y="925" font-size="19" font-weight="normal" text-anchor="start">25 rev/s drive, 1:100 reducer</text>
+<rect x="700" y="150.0" width="1180" height="130" fill="#ffffff" stroke="#1f2933"/>
+<text x="720" y="205.0" font-size="22" font-weight="bold" text-anchor="start">B1 Position</text>
+<text x="720" y="240.0" font-size="18" font-weight="normal" text-anchor="start">x(t): sine, 1.6 m, 0.5 Hz</text>
+<rect x="1100" y="235.0" width="740" height="24" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="1433" y="205.0" width="74" height="28" fill="#a89a12" stroke="#1f2933"/>
+<rect x="1747" y="177.0" width="74" height="56" fill="#3d3d3d" stroke="#1f2933"/>
+<path d="M1360 185.0 H1580" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1580 185.0 H1360" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1470" y="275.0" font-size="14" font-weight="normal" text-anchor="middle">guide</text>
+<text x="1470" y="200.0" font-size="14" font-weight="normal" text-anchor="middle">slider</text>
+<text x="1735" y="205.0" font-size="14" font-weight="normal" text-anchor="end">obstacle</text>
+<rect x="700" y="291.6" width="1180" height="130" fill="#ffffff" stroke="#1f2933"/>
+<text x="720" y="346.6" font-size="22" font-weight="bold" text-anchor="start">B2 Speed</text>
+<text x="720" y="381.6" font-size="18" font-weight="normal" text-anchor="start">v(t) = 1.6π cos(πt) m/s</text>
+<rect x="1100" y="376.6" width="740" height="24" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="1433" y="346.6" width="74" height="28" fill="#a89a12" stroke="#1f2933"/>
+<rect x="1747" y="318.6" width="74" height="56" fill="#3d3d3d" stroke="#1f2933"/>
+<path d="M1360 326.6 H1580" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1580 326.6 H1360" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1470" y="416.6" font-size="14" font-weight="normal" text-anchor="middle">guide</text>
+<text x="1470" y="341.6" font-size="14" font-weight="normal" text-anchor="middle">slider</text>
+<text x="1735" y="346.6" font-size="14" font-weight="normal" text-anchor="end">obstacle</text>
+<rect x="700" y="433.2" width="1180" height="130" fill="#ffffff" stroke="#1f2933"/>
+<text x="720" y="488.2" font-size="22" font-weight="bold" text-anchor="start">B3 Force</text>
+<text x="720" y="523.2" font-size="18" font-weight="normal" text-anchor="start">F = 200 N, initial v = 1.6π m/s</text>
+<rect x="1100" y="518.2" width="740" height="24" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="1433" y="488.2" width="74" height="28" fill="#a89a12" stroke="#1f2933"/>
+<rect x="1747" y="460.2" width="74" height="56" fill="#3d3d3d" stroke="#1f2933"/>
+<path d="M1360 468.2 H1580" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1580 468.2 H1360" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1470" y="558.2" font-size="14" font-weight="normal" text-anchor="middle">guide</text>
+<text x="1470" y="483.2" font-size="14" font-weight="normal" text-anchor="middle">slider</text>
+<text x="1735" y="488.2" font-size="14" font-weight="normal" text-anchor="end">obstacle</text>
+<rect x="700" y="574.8" width="1180" height="130" fill="#ffffff" stroke="#1f2933"/>
+<text x="720" y="629.8" font-size="22" font-weight="bold" text-anchor="start">B4 Force with PD feedback</text>
+<text x="720" y="664.8" font-size="18" font-weight="normal" text-anchor="start">target 1.6 sin(πt) m</text>
+<rect x="1100" y="659.8" width="740" height="24" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="1433" y="629.8" width="74" height="28" fill="#a89a12" stroke="#1f2933"/>
+<rect x="1747" y="601.8" width="74" height="56" fill="#3d3d3d" stroke="#1f2933"/>
+<path d="M1360 609.8 H1580" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1580 609.8 H1360" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1470" y="699.8" font-size="14" font-weight="normal" text-anchor="middle">guide</text>
+<text x="1470" y="624.8" font-size="14" font-weight="normal" text-anchor="middle">slider</text>
+<text x="1735" y="629.8" font-size="14" font-weight="normal" text-anchor="end">obstacle</text>
+<rect x="700" y="716.4" width="1180" height="130" fill="#ffffff" stroke="#1f2933"/>
+<text x="720" y="771.4" font-size="22" font-weight="bold" text-anchor="start">B5 Driveline</text>
+<text x="720" y="806.4" font-size="18" font-weight="normal" text-anchor="start">±180 rad drive strokes, 1:100</text>
+<rect x="1100" y="801.4" width="740" height="24" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="1433" y="771.4" width="74" height="28" fill="#a89a12" stroke="#1f2933"/>
+<rect x="1747" y="743.4" width="74" height="56" fill="#3d3d3d" stroke="#1f2933"/>
+<path d="M1360 751.4 H1580" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1580 751.4 H1360" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1470" y="841.4" font-size="14" font-weight="normal" text-anchor="middle">guide</text>
+<text x="1470" y="766.4" font-size="14" font-weight="normal" text-anchor="middle">slider</text>
+<text x="1735" y="771.4" font-size="14" font-weight="normal" text-anchor="end">obstacle</text>
+<rect x="700" y="858.0" width="1180" height="130" fill="#ffffff" stroke="#1f2933"/>
+<text x="720" y="913.0" font-size="22" font-weight="bold" text-anchor="start">B6 Updated setpoint</text>
+<text x="720" y="948.0" font-size="18" font-weight="normal" text-anchor="start">2.6 sin(1.8t), clamped to ±1.4 m</text>
+<rect x="1100" y="943.0" width="740" height="24" fill="#b8c2cc" stroke="#1f2933"/>
+<rect x="1433" y="913.0" width="74" height="28" fill="#a89a12" stroke="#1f2933"/>
+<rect x="1747" y="885.0" width="74" height="56" fill="#3d3d3d" stroke="#1f2933"/>
+<path d="M1360 893.0 H1580" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1580 893.0 H1360" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1470" y="983.0" font-size="14" font-weight="normal" text-anchor="middle">guide</text>
+<text x="1470" y="908.0" font-size="14" font-weight="normal" text-anchor="middle">slider</text>
+<text x="1735" y="913.0" font-size="14" font-weight="normal" text-anchor="end">obstacle</text>
+<rect x="40" y="1012" width="1840" height="30" fill="#4a78a8" stroke="#1f2933"/>
+<text x="960" y="1068" font-size="19" font-weight="normal" text-anchor="middle">Fixed floor. Gravity acts downward (−Y). Contacts: non-smooth (NSC) with Bullet collision detection.</text>
+<path d="M1870 30 V95" fill="none" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="1855" y="70" font-size="24" font-weight="normal" text-anchor="end">g</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphNTFmYjVkNi0wMDAzLTQwNTAtOTBjMC1kYmM5ODJiNmY1NDYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaKT7rftn5mRoy/pTwsr7q/kAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowNjFjYWRiNy01OTIyLTQ1ZGEtOTI0Zi04ZTc5MTlhMmE2MTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoffIuXzYMT0gjxMgv48DpwAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSH3gEblApUssQxGQsY+AUYHKEXHHqhbFYcN6qyoIT9CkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKq8uf4fpZzEuTcBUhfCcr8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBFkjouV1CeOqllR9Lnqm++GNHjlMsSn+9lIWO4fzdXIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSkCZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmE1MWZiNWQ2LTAwMDMtNDA1MC05MGMwLWRiYzk4MmI2ZjU0Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjAzZmJhOTg5LTc2OTctNDE2My1hNWU4LWFlMzNmYmFlN2E5OHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBIfeARuUClSyxDEZCxj4BRgcoRcceqFsVhw3qrKghP0KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyPElRCALnuB6a0ImYbFO5fu6nMKHrW0I1lMTOVEG4yKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggq0rzn+XrqcXnU45CZto/CFwEVgKsVECqSovMOclkd+F0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKzEQJSMHU3DZiGgI8H8mlDSQE87scj12l+NjXsp6CGXO2XxG23VoVj8Mz2mLSgyKf3vClPIl9IaFyiOJvSavkY=</c2pa:manifest></metadata></svg>
