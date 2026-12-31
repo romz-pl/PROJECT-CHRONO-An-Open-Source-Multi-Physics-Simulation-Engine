@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1920" height="1080" fill="#f3f6f9"/>
+<text x="40" y="58" font-size="38" fill="#1d2733" text-anchor="start" font-weight="bold">Three-wheel Mecanum robot: physical process and simulation</text>
+<rect x="40" y="90" width="900" height="950" rx="14" fill="#fff" stroke="#c5ced8" stroke-width="2"/>
+<rect x="970" y="90" width="910" height="500" rx="14" fill="#fff" stroke="#c5ced8" stroke-width="2"/>
+<rect x="970" y="620" width="910" height="420" rx="14" fill="#fff" stroke="#c5ced8" stroke-width="2"/>
+<text x="70" y="135" font-size="26" fill="#1d2733" text-anchor="start" font-weight="bold">Top view (X–Z plane), schematic</text>
+<circle cx="490" cy="500" r="156.79999999999998" fill="#dbe5ef" stroke="#46627f" stroke-width="3"/>
+<g transform="translate(490,500) rotate(0)">
+<line x1="0" y1="0" x2="0" y2="224" stroke="#46627f" stroke-width="6" stroke-dasharray="12 8"/>
+<rect x="-84" y="193.2" width="168" height="61.60000000000001" rx="12" fill="#fff" stroke="#1d2733" stroke-width="3"/>
+<ellipse cx="-52" cy="224" rx="13" ry="32" transform="rotate(45 -52 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+<ellipse cx="0" cy="224" rx="13" ry="38" transform="rotate(45 0 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+<ellipse cx="52" cy="224" rx="13" ry="32" transform="rotate(45 52 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+</g>
+<text x="490" y="794" font-size="24" fill="#1d2733" text-anchor="middle" font-weight="bold">Wheel A</text>
+<g transform="translate(490,500) rotate(-120)">
+<line x1="0" y1="0" x2="0" y2="224" stroke="#46627f" stroke-width="6" stroke-dasharray="12 8"/>
+<rect x="-84" y="193.2" width="168" height="61.60000000000001" rx="12" fill="#fff" stroke="#1d2733" stroke-width="3"/>
+<ellipse cx="-52" cy="224" rx="13" ry="32" transform="rotate(45 -52 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+<ellipse cx="0" cy="224" rx="13" ry="38" transform="rotate(45 0 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+<ellipse cx="52" cy="224" rx="13" ry="32" transform="rotate(45 52 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+</g>
+<text x="786" y="337" font-size="24" fill="#1d2733" text-anchor="middle" font-weight="bold">Wheel B</text>
+<g transform="translate(490,500) rotate(-240)">
+<line x1="0" y1="0" x2="0" y2="224" stroke="#46627f" stroke-width="6" stroke-dasharray="12 8"/>
+<rect x="-84" y="193.2" width="168" height="61.60000000000001" rx="12" fill="#fff" stroke="#1d2733" stroke-width="3"/>
+<ellipse cx="-52" cy="224" rx="13" ry="32" transform="rotate(45 -52 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+<ellipse cx="0" cy="224" rx="13" ry="38" transform="rotate(45 0 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+<ellipse cx="52" cy="224" rx="13" ry="32" transform="rotate(45 52 224)" fill="#e8913a" stroke="#7a4610" stroke-width="2"/>
+</g>
+<text x="194" y="337" font-size="24" fill="#1d2733" text-anchor="middle" font-weight="bold">Wheel C</text>
+<line x1="490" y1="500" x2="598.0" y2="500.0" stroke="#c0392b" stroke-width="5"/>
+<polygon points="610.0,500.0 593.8,492.2 593.8,507.8" fill="#c0392b"/>
+<text x="618" y="507" font-size="22" fill="#c0392b" text-anchor="start" font-weight="normal">X</text>
+<line x1="490" y1="500" x2="490.0" y2="608.0" stroke="#2471a3" stroke-width="5"/>
+<polygon points="490.0,620.0 497.8,603.8 482.2,603.8" fill="#2471a3"/>
+<text x="500" y="635" font-size="22" fill="#2471a3" text-anchor="start" font-weight="normal">Z</text>
+<path d="M 490 430 A 70 70 0 0 0 420 500" fill="none" stroke="#1e8449" stroke-width="5"/>
+<line x1="420" y1="490" x2="420.3" y2="496.0" stroke="#1e8449" stroke-width="5"/>
+<polygon points="421.0,508.0 427.9,491.4 412.3,492.3" fill="#1e8449"/>
+<text x="405" y="435" font-size="30" fill="#1e8449" text-anchor="start" font-weight="normal">ω</text>
+<text x="70" y="875" font-size="22" fill="#1d2733" text-anchor="start" font-weight="normal">Inputs: translation (vx, vz) with keys Q/W and A/Z; rotation ω with E/R</text>
+<text x="70" y="915" font-size="22" fill="#1d2733" text-anchor="start" font-weight="normal">Platform radius 5.6 · wheel centres at L = 8 · wheel radius r = 3</text>
+<text x="70" y="955" font-size="22" fill="#1d2733" text-anchor="start" font-weight="normal">8 rollers per wheel (3 drawn), inclined at α = 45°</text>
+<text x="70" y="995" font-size="24" fill="#1d2733" text-anchor="start" font-weight="bold">Wheel speed, as coded:  Ω = ω·L + (Rᵀv)ₓ / (r·sin α)</text>
+<text x="1000" y="135" font-size="26" fill="#1d2733" text-anchor="start" font-weight="bold">Side view of one wheel: drop, contact and friction</text>
+<rect x="1010" y="509.0" width="830" height="36" fill="#a7a29a"/>
+<text x="1825" y="535.0" font-size="20" fill="#1d2733" text-anchor="end" font-weight="normal">fixed ground (top at y = −4.5)</text>
+<circle cx="1330" cy="320" r="126" fill="none" stroke="#7f8c9a" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="1190" y="220" font-size="20" fill="#1d2733" text-anchor="end" font-weight="normal">start: y = 0</text>
+<circle cx="1330" cy="383.0" r="126" fill="none" stroke="#1d2733" stroke-width="3"/>
+<ellipse cx="1330.0" cy="481.7" rx="36" ry="20" transform="rotate(180 1330.0 481.7)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1260.2" cy="452.8" rx="36" ry="20" transform="rotate(225 1260.2 452.8)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1231.3" cy="383.0" rx="36" ry="20" transform="rotate(270 1231.3 383.0)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1260.2" cy="313.2" rx="36" ry="20" transform="rotate(315 1260.2 313.2)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1330.0" cy="284.3" rx="36" ry="20" transform="rotate(360 1330.0 284.3)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1399.8" cy="313.2" rx="36" ry="20" transform="rotate(405 1399.8 313.2)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1428.7" cy="383.0" rx="36" ry="20" transform="rotate(450 1428.7 383.0)" fill="#e8913a" stroke="#7a4610"/>
+<ellipse cx="1399.8" cy="452.8" rx="36" ry="20" transform="rotate(495 1399.8 452.8)" fill="#e8913a" stroke="#7a4610"/>
+<circle cx="1330" cy="383.0" r="63.0" fill="#dbe5ef" stroke="#46627f" stroke-width="3"/>
+<line x1="1330" y1="383.0" x2="1330.0" y2="461.0" stroke="#6c3483" stroke-width="5"/>
+<polygon points="1330.0,473.0 1337.8,456.8 1322.2,456.8" fill="#6c3483"/>
+<text x="1342" y="463.0" font-size="22" fill="#6c3483" text-anchor="start" font-weight="normal">m g</text>
+<line x1="1322" y1="509.0" x2="1322.0" y2="431.0" stroke="#1e8449" stroke-width="5"/>
+<polygon points="1322.0,419.0 1314.2,435.2 1329.8,435.2" fill="#1e8449"/>
+<text x="1310" y="439.0" font-size="26" fill="#1e8449" text-anchor="end" font-weight="normal">N</text>
+<line x1="1330" y1="509.0" x2="1468.0" y2="509.0" stroke="#c0392b" stroke-width="5"/>
+<polygon points="1480.0,509.0 1463.8,501.2 1463.8,516.8" fill="#c0392b"/>
+<text x="1490" y="499.0" font-size="22" fill="#c0392b" text-anchor="start" font-weight="normal">friction |F| ≤ 0.6 N</text>
+<path d="M 1295 353.0 A 46 46 0 0 1 1365 353.0" fill="none" stroke="#2471a3" stroke-width="5"/>
+<line x1="1360" y1="347.0" x2="1364.8" y2="353.4" stroke="#2471a3" stroke-width="5"/>
+<polygon points="1372.0,363.0 1368.5,345.3 1356.0,354.7" fill="#2471a3"/>
+<text x="1280" y="371.0" font-size="26" fill="#2471a3" text-anchor="middle" font-weight="normal">Ω</text>
+<text x="1530" y="240" font-size="19" fill="#1d2733" text-anchor="start" font-weight="normal">1. Gravity drops the robot 1.5 units</text>
+<text x="1530" y="280" font-size="19" fill="#1d2733" text-anchor="start" font-weight="normal">2. Barrel rollers touch the floor</text>
+<text x="1530" y="320" font-size="19" fill="#1d2733" text-anchor="start" font-weight="normal">3. Motors spin the spindles</text>
+<text x="1530" y="360" font-size="19" fill="#1d2733" text-anchor="start" font-weight="normal">4. Rollers turn freely on revolute joints</text>
+<text x="1530" y="400" font-size="19" fill="#1d2733" text-anchor="start" font-weight="normal">5. Friction at contacts moves the robot</text>
+<text x="1000" y="665" font-size="26" fill="#1d2733" text-anchor="start" font-weight="bold">One time step (Δt = 0.01 s)</text>
+<rect x="1000" y="710" width="250" height="100" rx="14" fill="#eaf1f8" stroke="#c5ced8" stroke-width="2"/>
+<text x="1125" y="752" font-size="21" fill="#1d2733" text-anchor="middle" font-weight="bold">Collision detection</text>
+<text x="1125" y="784" font-size="18" fill="#1d2733" text-anchor="middle" font-weight="normal">Bullet: rollers vs. ground</text>
+<rect x="1300" y="710" width="250" height="100" rx="14" fill="#eaf1f8" stroke="#c5ced8" stroke-width="2"/>
+<text x="1425" y="752" font-size="21" fill="#1d2733" text-anchor="middle" font-weight="bold">Contact + joint solve</text>
+<text x="1425" y="784" font-size="18" fill="#1d2733" text-anchor="middle" font-weight="normal">PSOR, max. 30 iterations</text>
+<rect x="1600" y="710" width="250" height="100" rx="14" fill="#eaf1f8" stroke="#c5ced8" stroke-width="2"/>
+<text x="1725" y="752" font-size="21" fill="#1d2733" text-anchor="middle" font-weight="bold">Integration</text>
+<text x="1725" y="784" font-size="18" fill="#1d2733" text-anchor="middle" font-weight="normal">projected implicit Euler</text>
+<rect x="1600" y="880" width="250" height="100" rx="14" fill="#eaf1f8" stroke="#c5ced8" stroke-width="2"/>
+<text x="1725" y="922" font-size="21" fill="#1d2733" text-anchor="middle" font-weight="bold">Motor update</text>
+<text x="1725" y="954" font-size="18" fill="#1d2733" text-anchor="middle" font-weight="normal">inverse kinematics</text>
+<rect x="1300" y="880" width="250" height="100" rx="14" fill="#eaf1f8" stroke="#c5ced8" stroke-width="2"/>
+<text x="1425" y="922" font-size="21" fill="#1d2733" text-anchor="middle" font-weight="bold">Real-time wait</text>
+<text x="1425" y="954" font-size="18" fill="#1d2733" text-anchor="middle" font-weight="normal">ChRealtimeStepTimer</text>
+<rect x="1000" y="880" width="250" height="100" rx="14" fill="#eaf1f8" stroke="#c5ced8" stroke-width="2"/>
+<text x="1125" y="922" font-size="21" fill="#1d2733" text-anchor="middle" font-weight="bold">Render</text>
+<text x="1125" y="954" font-size="18" fill="#1d2733" text-anchor="middle" font-weight="normal">Irrlicht (next frame)</text>
+<line x1="1250" y1="760" x2="1288.0" y2="760.0" stroke="#46627f" stroke-width="5"/>
+<polygon points="1300.0,760.0 1283.8,752.2 1283.8,767.8" fill="#46627f"/>
+<line x1="1550" y1="760" x2="1588.0" y2="760.0" stroke="#46627f" stroke-width="5"/>
+<polygon points="1600.0,760.0 1583.8,752.2 1583.8,767.8" fill="#46627f"/>
+<line x1="1725" y1="810" x2="1725.0" y2="868.0" stroke="#46627f" stroke-width="5"/>
+<polygon points="1725.0,880.0 1732.8,863.8 1717.2,863.8" fill="#46627f"/>
+<line x1="1600" y1="930" x2="1562.0" y2="930.0" stroke="#46627f" stroke-width="5"/>
+<polygon points="1550.0,930.0 1566.2,937.8 1566.2,922.2" fill="#46627f"/>
+<line x1="1300" y1="930" x2="1262.0" y2="930.0" stroke="#46627f" stroke-width="5"/>
+<polygon points="1250.0,930.0 1266.2,937.8 1266.2,922.2" fill="#46627f"/>
+<line x1="1125" y1="880" x2="1125.0" y2="822.0" stroke="#46627f" stroke-width="5"/>
+<polygon points="1125.0,810.0 1117.2,826.2 1132.8,826.2" fill="#46627f"/>
+<text x="1425" y="850" font-size="19" fill="#46627f" text-anchor="middle" font-weight="normal">new motor speeds act in the following step</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozYzJkY2UxNi0wZTExLTRlMDgtYjU5Zi03ZGY2MGI5Y2VhNmYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO1EZSbzIWQnqHDReP0t3GkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkM2RmOTY3NC02NjZmLTRiNmUtYjFlYy0wZjI2NzYzYmIwZGVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNowU7YzXtuL8SlL1ngqTBiagAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGC8nSWEBJymTURy0YIc5+GyxkNRuMZxL1wcMn3jskuWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCT1ZIPwLXhTB9ccKMhbVycAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOBjT4c84vkMhhSymQiB45YpwphTH7o4QXrJH6xopeIJZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS0RZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNjMmRjZTE2LTBlMTEtNGUwOC1iNTlmLTdkZjYwYjljZWE2Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI3MjNmZjk0LTNmMmEtNDhkNC04NGJjLWU5ZjQyNzgxNWJhMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAYLydJYQEnKZNRHLRghzn4bLGQ1G4xnEvXBwyfeOyS5aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg/GeVTS9jpbIArhAS8N7Ary6ijIJuEwMceQzOBC7JYLuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggrRFLKGNwo4u4Y+qcPqP0708AcC27+e1mgIXgOojlSFV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNpMqSdajkRxuRuD9xiq+pKfB4AYFuqcJkdruxLs5S7TjHm9vH9Gay8MB7RrXUu8I4a/nPvTc06nt39eQ9HSVzI=</c2pa:manifest></metadata></svg>
