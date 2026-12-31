@@ -216,6 +216,46 @@
 <td><img src="./demo_MBS_prismatic_force/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_prismatic_limits/README.md">demo_MBS_prismatic_limits</a></td>
+<td><img src="./demo_MBS_prismatic_limits/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_report_collisions/README.md">demo_MBS_report_collisions</a></td>
+<td><img src="./demo_MBS_report_collisions/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_rev_limits/README.md">demo_MBS_rev_limits</a></td>
+<td><img src="./demo_MBS_rev_limits/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_rev_reactions/README.md">demo_MBS_rev_reactions</a></td>
+<td><img src="./demo_MBS_rev_reactions/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_rev_sph/README.md">demo_MBS_rev_sph</a></td>
+<td><img src="./demo_MBS_rev_sph/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_rev_trans/README.md">demo_MBS_rev_trans</a></td>
+<td><img src="./demo_MBS_rev_trans/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_rot_spring/README.md">demo_MBS_rot_spring</a></td>
+<td><img src="./demo_MBS_rot_spring/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_spinning_tops/README.md">demo_MBS_spinning_tops</a></td>
+<td><img src="./demo_MBS_spinning_tops/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
