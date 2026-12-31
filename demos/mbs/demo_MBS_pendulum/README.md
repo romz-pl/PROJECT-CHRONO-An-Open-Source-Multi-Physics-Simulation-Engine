@@ -6,7 +6,9 @@ This Project Chrono demo **[demo_MBS_pendulum.cpp](./demo_MBS_pendulum.cpp)** si
 
 Time advances with a fixed step $\Delta t = 0.01$ s. Before each step, a linear drag force is evaluated for bodies whose centre of mass lies inside the semi-infinite wind cylinder:
 
-$$\mathbf{F} = \rho\,(\mathbf{v}_{\mathrm{wind}} - \mathbf{v}_{\mathrm{body}})$$
+$$
+\mathbf{F} = \rho\,(\mathbf{v} _ {\mathrm{wind}} - \mathbf{v} _ {\mathrm{body}})
+$$
 
 Outside it, $\mathbf{v}_{\mathrm{wind}} = 0$, giving pure damping. The force is held constant during the step (explicit coupling) and ignores body area and orientation. The fan axis rotates at $0.5$ rad/s. `ChRealtimeStepTimer` only paces execution against wall-clock time.
 
