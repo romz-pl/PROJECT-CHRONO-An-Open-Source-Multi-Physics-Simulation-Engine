@@ -181,6 +181,41 @@
 <td><img src="./demo_MBS_link_bushing/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_link_mate/README.md">demo_MBS_link_mate</a></td>
+<td><img src="./demo_MBS_link_mate/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_mecanum/README.md">demo_MBS_mecanum</a></td>
+<td><img src="./demo_MBS_mecanum/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_motors/README.md">demo_MBS_motors</a></td>
+<td><img src="./demo_MBS_motors/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_object_drop/README.md">demo_MBS_object_drop</a></td>
+<td><img src="./demo_MBS_object_drop/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_pendulum/README.md">demo_MBS_pendulum</a></td>
+<td><img src="./demo_MBS_pendulum/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_planar/README.md">demo_MBS_planar</a></td>
+<td><img src="./demo_MBS_planar/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_prismatic_force/README.md">demo_MBS_prismatic_force</a></td>
+<td><img src="./demo_MBS_prismatic_force/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
