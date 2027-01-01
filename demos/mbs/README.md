@@ -256,6 +256,31 @@
 <td><img src="./demo_MBS_spinning_tops/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_MBS_spring/README.md">demo_MBS_spring</a></td>
+<td><img src="./demo_MBS_spring/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_suspension/README.md">demo_MBS_suspension</a></td>
+<td><img src="./demo_MBS_suspension/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_topmount/README.md">demo_MBS_topmount</a></td>
+<td><img src="./demo_MBS_topmount/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_tracks/README.md">demo_MBS_tracks</a></td>
+<td><img src="./demo_MBS_tracks/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_MBS_ujoint/README.md">demo_MBS_ujoint</a></td>
+<td><img src="./demo_MBS_ujoint/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
