@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Helvetica,Arial,sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="960" y="65" font-size="40" fill="#1f2937" text-anchor="middle" font-weight="bold">Topmount damper: spring and frictional damper in series</text>
+<text x="260" y="135" font-size="28" fill="#b91c1c" text-anchor="middle" font-weight="bold">Assembly 1: amplitude 2 mm</text>
+<path d="M130 200H390" fill="none" stroke="#1f2937" stroke-width="6" />
+<path d="M140 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M170 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M200 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M230 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M260 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M290 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M320 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M350 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M380 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<text x="405" y="208" font-size="22" fill="#1f2937" text-anchor="start" font-weight="normal">ground</text>
+<path d="M260 200V240L220 250L300 275L220 300L300 325L220 350L300 375L220 400L300 425L260 450V480" fill="none" stroke="#047857" stroke-width="5" />
+<text x="200" y="345" font-size="30" fill="#047857" text-anchor="middle" font-weight="normal">k</text>
+<circle cx="260" cy="480" r="9" fill="#1f2937"/>
+<path d="M260 480V540M210 660V540H310V660" fill="none" stroke="#1f2937" stroke-width="4" />
+<path d="M260 750V615M220 615H300" fill="none" stroke="#1f2937" stroke-width="4" />
+<text x="195" y="595" font-size="26" fill="#1f2937" text-anchor="end" font-weight="normal">F_d(v)</text>
+<text x="195" y="627" font-size="22" fill="#1f2937" text-anchor="end" font-weight="normal">+ friction</text>
+<rect x="170" y="750" width="180" height="110" rx="6" fill="#b91c1c"/>
+<text x="260" y="815" font-size="26" fill="#fff" text-anchor="middle" font-weight="normal">body 1: 1 kg</text>
+<path d="M380 760V850" fill="none" stroke="#c2410c" stroke-width="5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="260" y="910" font-size="24" fill="#c2410c" text-anchor="middle" font-weight="normal">y(t) = 2 mm · sin(2π · 0.5 Hz · t)</text>
+<path d="M335 208V480" fill="none" stroke="#6b7280" stroke-width="2" />
+<path d="M325 480h20" fill="none" stroke="#6b7280" stroke-width="2" />
+<text x="347" y="340.0" font-size="30" fill="#6b7280" text-anchor="start" font-weight="normal">s</text>
+<path d="M420 230V750" fill="none" stroke="#6b7280" stroke-width="2" />
+<path d="M410 750h20" fill="none" stroke="#6b7280" stroke-width="2" />
+<text x="432" y="575.0" font-size="30" fill="#6b7280" text-anchor="start" font-weight="normal">u</text>
+<text x="700" y="135" font-size="28" fill="#1d4ed8" text-anchor="middle" font-weight="bold">Assembly 2: amplitude 20 mm</text>
+<path d="M570 200H830" fill="none" stroke="#1f2937" stroke-width="6" />
+<path d="M580 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M610 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M640 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M670 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M700 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M730 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M760 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M790 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<path d="M820 200l20 -22" fill="none" stroke="#1f2937" stroke-width="3" />
+<text x="845" y="208" font-size="22" fill="#1f2937" text-anchor="start" font-weight="normal">ground</text>
+<path d="M700 200V240L660 250L740 275L660 300L740 325L660 350L740 375L660 400L740 425L700 450V480" fill="none" stroke="#047857" stroke-width="5" />
+<text x="640" y="345" font-size="30" fill="#047857" text-anchor="middle" font-weight="normal">k</text>
+<circle cx="700" cy="480" r="9" fill="#1f2937"/>
+<path d="M700 480V540M650 660V540H750V660" fill="none" stroke="#1f2937" stroke-width="4" />
+<path d="M700 750V615M660 615H740" fill="none" stroke="#1f2937" stroke-width="4" />
+<text x="635" y="595" font-size="26" fill="#1f2937" text-anchor="end" font-weight="normal">F_d(v)</text>
+<text x="635" y="627" font-size="22" fill="#1f2937" text-anchor="end" font-weight="normal">+ friction</text>
+<rect x="610" y="750" width="180" height="110" rx="6" fill="#1d4ed8"/>
+<text x="700" y="815" font-size="26" fill="#fff" text-anchor="middle" font-weight="normal">body 2: 1 kg</text>
+<path d="M820 760V850" fill="none" stroke="#c2410c" stroke-width="5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="700" y="910" font-size="24" fill="#c2410c" text-anchor="middle" font-weight="normal">y(t) = 20 mm · sin(2π · 0.5 Hz · t)</text>
+<path d="M775 208V480" fill="none" stroke="#6b7280" stroke-width="2" />
+<path d="M765 480h20" fill="none" stroke="#6b7280" stroke-width="2" />
+<text x="787" y="340.0" font-size="30" fill="#6b7280" text-anchor="start" font-weight="normal">s</text>
+<path d="M860 230V750" fill="none" stroke="#6b7280" stroke-width="2" />
+<path d="M850 750h20" fill="none" stroke="#6b7280" stroke-width="2" />
+<text x="872" y="575.0" font-size="30" fill="#6b7280" text-anchor="start" font-weight="normal">u</text>
+<text x="1440" y="135" font-size="28" fill="#1f2937" text-anchor="middle" font-weight="bold">Damper characteristic (from lookup table)</text>
+<path d="M1120 480H1770" fill="none" stroke="#9ca3af" stroke-width="2" />
+<path d="M1440 180V820" fill="none" stroke="#9ca3af" stroke-width="2" />
+<path d="M1160 474v12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1160" y="514" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="normal">-2</text>
+<path d="M1300 474v12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1300" y="514" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="normal">-1</text>
+<path d="M1580 474v12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1580" y="514" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="normal">1</text>
+<path d="M1720 474v12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1720" y="514" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="normal">2</text>
+<path d="M1434 750.0h12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1428" y="757.0" font-size="20" fill="#1f2937" text-anchor="end" font-weight="normal">-1000</text>
+<path d="M1434 615.0h12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1428" y="622.0" font-size="20" fill="#1f2937" text-anchor="end" font-weight="normal">-500</text>
+<path d="M1434 345.0h12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1428" y="352.0" font-size="20" fill="#1f2937" text-anchor="end" font-weight="normal">500</text>
+<path d="M1434 210.0h12" fill="none" stroke="#9ca3af" stroke-width="2" />
+<text x="1428" y="217.0" font-size="20" fill="#1f2937" text-anchor="end" font-weight="normal">1000</text>
+<text x="1775" y="466" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="normal">v (m/s)</text>
+<text x="1452" y="190" font-size="22" fill="#1f2937" text-anchor="start" font-weight="normal">F (N)</text>
+<clipPath id="c"><rect x="1120" y="180" width="660" height="640"/></clipPath>
+<path d="M1160.0 3207.0L1228.9 1452.0L1281.7 1263.0L1360.8 912.0L1376.7 844.5L1397.8 777.0L1418.9 682.5L1434.7 561.0L1440.0 507.0L1440.0 453.0L1445.3 426.0L1461.1 412.5L1482.2 399.0L1503.3 385.5L1519.2 372.0L1598.3 318.0L1651.1 291.0L1720.0 183.0" fill="none" stroke="#7c3aed" stroke-width="5" clip-path="url(#c)"/>
+<text x="1460" y="420" font-size="22" fill="#7c3aed" text-anchor="start" font-weight="normal">±100 N static friction</text>
+<text x="1130" y="850" font-size="20" fill="#6b7280" text-anchor="start" font-weight="normal">Compression branch continues off the plot, to −10,100 N at −2 m/s</text>
+<rect x="80" y="950" width="1760" height="90" rx="10" fill="#f3f4f6"/>
+<text x="960" y="1005" font-size="28" fill="#1f2937" text-anchor="middle" font-weight="normal">Series force balance: F_d(du/dt − ds/dt) = k·s    →    ds/dt = du/dt − F_d⁻¹(k·s),    k = 400 000 N/m,  gravity off</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5MDM3MjgzMS0wYjU5LTQ5YjEtOGVjOC1jNzU0ZjNlZmQ2YWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGxTX//HKFa1x5XQ+jqaCi8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2OGFmOTg1OS1lOWI4LTRmMWItOWYyOS1iMjM0ZTJkZjg4M2RscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoz4vu8VDg4/VEhJp9TzrEvAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgguAZXjiiWSzqd5sGKXpCa51ccaZX42pscjpm2oX/20KykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMYI8OS9Fwvj70WPtktRqrkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJuwAEfR3KMd2S+1h9gmWnh+YKbSJN+1191/EemnRRQlZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSH+Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjkwMzcyODMxLTBiNTktNDliMS04ZWM4LWM3NTRmM2VmZDZhZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE2MzAzMDAyLTNhMDMtNGM5MS1hZTY0LWVlYjgzMWY4MmNiYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC4BleOKJZLOp3mwYpekJrnVxxplfjamxyOmbahf/bQrKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggVY4rEMG52LzrlP1joTMGP5rdl+fl8UJIKP8/S+ke7e+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggn2BNxwUMJyCPGK4xc9CKIvH3fnS9gRuxD+afRvnafyl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBSRW+f/W4IkpK6Zd7ZtGC0DA9jwWES9jwvDatCAjpS4YO1+65Nw0DBj29HDK45BPXKeBN3fvb3XG2T418w3scE=</c2pa:manifest></metadata></svg>
