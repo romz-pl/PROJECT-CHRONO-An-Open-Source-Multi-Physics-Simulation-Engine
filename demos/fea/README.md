@@ -21,6 +21,36 @@
 <td><img src="./demo_FEA_beamsEuler/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_FEA_beams_extrude/README.md">demo_FEA_beams_extrude</a></td>
+<td><img src="./demo_FEA_beams_extrude/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_beamsIGA/README.md">demo_FEA_beamsIGA</a></td>
+<td><img src="./demo_FEA_beamsIGA/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_beams_rotor/README.md">demo_FEA_beams_rotor</a></td>
+<td><img src="./demo_FEA_beams_rotor/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_beams_static/README.md">demo_FEA_beams_static</a></td>
+<td><img src="./demo_FEA_beams_static/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_cables/README.md">demo_FEA_cables</a></td>
+<td><img src="./demo_FEA_cables/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_cablesMKL/README.md">demo_FEA_cablesMKL</a></td>
+<td><img src="./demo_FEA_cablesMKL/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
