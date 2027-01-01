@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Helvetica,Arial,sans-serif" fill="#1d2733" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="80" y="70" font-size="40" text-anchor="start" fill="#1d2733" font-weight="bold">Six cable and rigid-body chains swinging under gravity</text>
+<text x="80" y="110" font-size="24" text-anchor="start" fill="#556" font-weight="normal">Project Chrono, ANCF cable elements (Model3)</text>
+<text x="80" y="190" font-size="28" text-anchor="start" fill="#1d2733" font-weight="bold">Top view (x–y): initial state, to scale along each axis</text>
+<line x1="100.0" y1="240.0" x2="100.0" y2="700.0" stroke="#555" stroke-width="6" />
+<line x1="100.0" y1="290.0" x2="170.0" y2="290.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="100.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="170.0" cy="290.0" r="6" fill="#0b3d66"/>
+<line x1="310.0" y1="290.0" x2="730.0" y2="290.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="310.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="370.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="430.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="490.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="550.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="610.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="670.0" cy="290.0" r="6" fill="#0b3d66"/>
+<circle cx="730.0" cy="290.0" r="6" fill="#0b3d66"/>
+<rect x="170.0" y="276" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<rect x="730.0" y="276" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<circle cx="100.0" cy="290.0" r="11" fill="#c0392b"/>
+<text x="900" y="297" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">1 + 7</text>
+<line x1="100.0" y1="360.0" x2="240.0" y2="360.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="100.0" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="170.0" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="240.0" cy="360.0" r="6" fill="#0b3d66"/>
+<line x1="380.0" y1="360.0" x2="730.0" y2="360.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="380.0" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="438.3" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="496.7" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="555.0" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="613.3" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="671.7" cy="360.0" r="6" fill="#0b3d66"/>
+<circle cx="730.0" cy="360.0" r="6" fill="#0b3d66"/>
+<rect x="240.0" y="346" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<rect x="730.0" y="346" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<circle cx="100.0" cy="360.0" r="11" fill="#c0392b"/>
+<text x="900" y="367" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">2 + 6</text>
+<line x1="100.0" y1="430.0" x2="310.0" y2="430.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="100.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="170.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="240.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="310.0" cy="430.0" r="6" fill="#0b3d66"/>
+<line x1="450.0" y1="430.0" x2="730.0" y2="430.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="450.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="506.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="562.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="618.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="674.0" cy="430.0" r="6" fill="#0b3d66"/>
+<circle cx="730.0" cy="430.0" r="6" fill="#0b3d66"/>
+<rect x="310.0" y="416" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<rect x="730.0" y="416" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<circle cx="100.0" cy="430.0" r="11" fill="#c0392b"/>
+<text x="900" y="437" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">3 + 5</text>
+<line x1="100.0" y1="500.0" x2="380.0" y2="500.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="100.0" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="170.0" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="240.0" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="310.0" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="380.0" cy="500.0" r="6" fill="#0b3d66"/>
+<line x1="520.0" y1="500.0" x2="730.0" y2="500.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="520.0" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="572.5" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="625.0" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="677.5" cy="500.0" r="6" fill="#0b3d66"/>
+<circle cx="730.0" cy="500.0" r="6" fill="#0b3d66"/>
+<rect x="380.0" y="486" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<rect x="730.0" y="486" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<circle cx="100.0" cy="500.0" r="11" fill="#c0392b"/>
+<text x="900" y="507" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">4 + 4</text>
+<line x1="100.0" y1="570.0" x2="450.0" y2="570.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="100.0" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="170.0" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="240.0" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="310.0" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="380.0" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="450.0" cy="570.0" r="6" fill="#0b3d66"/>
+<line x1="590.0" y1="570.0" x2="730.0" y2="570.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="590.0" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="636.7" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="683.3" cy="570.0" r="6" fill="#0b3d66"/>
+<circle cx="730.0" cy="570.0" r="6" fill="#0b3d66"/>
+<rect x="450.0" y="556" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<rect x="730.0" y="556" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<circle cx="100.0" cy="570.0" r="11" fill="#c0392b"/>
+<text x="900" y="577" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">5 + 3</text>
+<line x1="100.0" y1="640.0" x2="520.0" y2="640.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="100.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="170.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="240.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="310.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="380.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="450.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="520.0" cy="640.0" r="6" fill="#0b3d66"/>
+<line x1="660.0" y1="640.0" x2="730.0" y2="640.0" stroke="#1769aa" stroke-width="7" />
+<circle cx="660.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="695.0" cy="640.0" r="6" fill="#0b3d66"/>
+<circle cx="730.0" cy="640.0" r="6" fill="#0b3d66"/>
+<rect x="520.0" y="626" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<rect x="730.0" y="626" width="140.0" height="28" fill="#e8a33d" stroke="#7a4d0b" stroke-width="2"/>
+<circle cx="100.0" cy="640.0" r="11" fill="#c0392b"/>
+<text x="900" y="647" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">6 + 2</text>
+<text x="900" y="250" font-size="20" text-anchor="middle" fill="#556" font-weight="normal">elements</text>
+<line x1="100.0" y1="730.0" x2="870.0" y2="730.0" stroke="#556" stroke-width="2" />
+<line x1="100.0" y1="718.0" x2="100.0" y2="742.0" stroke="#556" stroke-width="2" />
+<line x1="870.0" y1="718.0" x2="870.0" y2="742.0" stroke="#556" stroke-width="2" />
+<text x="485.00000000000006" y="765" font-size="22" text-anchor="middle" fill="#1d2733" font-weight="normal">1.1 m total length, every chain</text>
+<line x1="100.0" y1="840.0" x2="190.0" y2="840.0" stroke="#1d2733" stroke-width="3" />
+<polygon fill="#1d2733" points="190.0,840.0 175.3,833.8 175.3,846.2"/>
+<text x="200" y="848" font-size="24" text-anchor="start" fill="#1d2733" font-weight="normal">x</text>
+<line x1="100.0" y1="840.0" x2="100.0" y2="790.0" stroke="#1d2733" stroke-width="3" />
+<polygon fill="#1d2733" points="100.0,790.0 93.8,804.7 106.2,804.7"/>
+<text x="75" y="800" font-size="24" text-anchor="start" fill="#1d2733" font-weight="normal">y</text>
+<text x="1040" y="190" font-size="28" text-anchor="start" fill="#1d2733" font-weight="bold">Side view (x–z): swing, schematic shapes</text>
+<g opacity="1">
+<polyline fill="none" stroke="#1769aa" stroke-width="6" points="1100.0,270.0 1109.0,270.0 1118.0,270.0 1127.0,270.0 1136.0,270.0 1145.0,270.0 1154.0,270.0 1163.0,270.0 1172.0,270.0 1181.0,270.0 1190.0,270.0 1199.0,270.0 1208.0,270.0 1217.0,270.0 1226.0,270.0 1235.0,270.0 1244.0,270.0 1253.0,270.0 1262.0,270.0 1271.0,270.0 1280.0,270.0"/>
+<polyline fill="none" stroke="#e8a33d" stroke-width="24" points="1280.0,270.0 1286.0,270.0 1292.0,270.0 1298.0,270.0 1304.0,270.0 1310.0,270.0 1316.0,270.0 1322.0,270.0 1328.0,270.0 1334.0,270.0 1340.0,270.0 1346.0,270.0 1352.0,270.0 1358.0,270.0 1364.0,270.0 1370.0,270.0 1376.0,270.0 1382.0,270.0 1388.0,270.0 1394.0,270.0 1400.0,270.0"/>
+<polyline fill="none" stroke="#1769aa" stroke-width="6" points="1400.0,270.0 1412.0,270.0 1424.0,270.0 1436.0,270.0 1448.0,270.0 1460.0,270.0 1472.0,270.0 1484.0,270.0 1496.0,270.0 1508.0,270.0 1520.0,270.0 1532.0,270.0 1544.0,270.0 1556.0,270.0 1568.0,270.0 1580.0,270.0 1592.0,270.0 1604.0,270.0 1616.0,270.0 1628.0,270.0 1640.0,270.0"/>
+<polyline fill="none" stroke="#e8a33d" stroke-width="24" points="1640.0,270.0 1646.0,270.0 1652.0,270.0 1658.0,270.0 1664.0,270.0 1670.0,270.0 1676.0,270.0 1682.0,270.0 1688.0,270.0 1694.0,270.0 1700.0,270.0 1706.0,270.0 1712.0,270.0 1718.0,270.0 1724.0,270.0 1730.0,270.0 1736.0,270.0 1742.0,270.0 1748.0,270.0 1754.0,270.0 1760.0,270.0"/>
+</g>
+<g opacity="0.7">
+<polyline fill="none" stroke="#1769aa" stroke-width="6" points="1100.0,270.0 1105.8,276.9 1111.7,283.7 1117.6,290.5 1123.6,297.2 1129.7,303.8 1135.8,310.4 1141.9,317.0 1148.2,323.5 1154.4,329.9 1160.8,336.3 1167.2,342.7 1173.6,349.0 1180.1,355.2 1186.7,361.3 1193.3,367.4 1199.9,373.5 1206.7,379.5 1213.4,385.4 1220.2,391.3 1227.1,397.1"/>
+<polyline fill="none" stroke="#e8a33d" stroke-width="24" points="1227.1,397.1 1231.7,401.0 1236.3,404.8 1240.9,408.7 1245.5,412.5 1250.1,416.4 1254.7,420.3 1259.3,424.1 1263.9,428.0 1268.5,431.8 1273.1,435.7 1277.7,439.5 1282.3,443.4 1286.9,447.3 1291.5,451.1 1296.1,455.0 1300.7,458.8 1305.3,462.7 1309.9,466.5 1314.4,470.4 1319.0,474.3"/>
+<polyline fill="none" stroke="#1769aa" stroke-width="6" points="1319.0,474.3 1328.3,481.9 1337.7,489.4 1347.2,496.7 1356.8,503.9 1366.5,511.0 1376.3,517.9 1386.2,524.6 1396.3,531.2 1406.4,537.6 1416.6,543.9 1427.0,550.0 1437.4,555.9 1447.9,561.7 1458.5,567.3 1469.2,572.7 1480.0,578.0 1490.9,583.1 1501.8,588.0 1512.8,592.8 1523.9,597.4"/>
+<polyline fill="none" stroke="#e8a33d" stroke-width="24" points="1523.9,597.4 1529.5,599.6 1535.0,601.9 1540.6,604.1 1546.2,606.3 1551.7,608.6 1557.3,610.8 1562.9,613.1 1568.4,615.3 1574.0,617.6 1579.6,619.8 1585.1,622.1 1590.7,624.3 1596.2,626.6 1601.8,628.8 1607.4,631.1 1612.9,633.3 1618.5,635.6 1624.1,637.8 1629.6,640.1 1635.2,642.3"/>
+</g>
+<g opacity="0.45">
+<polyline fill="none" stroke="#1769aa" stroke-width="6" points="1100.0,270.0 1098.5,278.9 1097.0,287.8 1095.7,296.6 1094.4,305.6 1093.2,314.5 1092.0,323.4 1091.0,332.3 1090.0,341.3 1089.1,350.2 1088.3,359.2 1087.5,368.2 1086.8,377.1 1086.3,386.1 1085.7,395.1 1085.3,404.1 1085.0,413.1 1084.7,422.1 1084.5,431.1 1084.4,440.1 1084.3,449.1"/>
+<polyline fill="none" stroke="#e8a33d" stroke-width="24" points="1084.3,449.1 1084.3,455.1 1084.3,461.1 1084.3,467.1 1084.3,473.1 1084.3,479.1 1084.3,485.1 1084.3,491.1 1084.3,497.1 1084.3,503.1 1084.3,509.1 1084.3,515.1 1084.3,521.1 1084.3,527.1 1084.3,533.1 1084.3,539.1 1084.3,545.1 1084.3,551.1 1084.3,557.1 1084.3,563.1 1084.3,569.1"/>
+<polyline fill="none" stroke="#1769aa" stroke-width="6" points="1084.3,569.1 1084.5,581.1 1084.9,593.1 1085.5,605.1 1086.4,617.0 1087.6,629.0 1089.0,640.9 1090.7,652.8 1092.7,664.6 1094.9,676.4 1097.4,688.1 1100.1,699.8 1103.1,711.5 1106.3,723.0 1109.8,734.5 1113.5,745.9 1117.5,757.2 1121.7,768.4 1126.2,779.6 1130.9,790.6 1135.9,801.5"/>
+<polyline fill="none" stroke="#e8a33d" stroke-width="24" points="1135.9,801.5 1138.4,807.0 1140.9,812.4 1143.5,817.9 1146.0,823.3 1148.5,828.7 1151.1,834.2 1153.6,839.6 1156.2,845.1 1158.7,850.5 1161.2,855.9 1163.8,861.4 1166.3,866.8 1168.8,872.2 1171.4,877.7 1173.9,883.1 1176.4,888.6 1179.0,894.0 1181.5,899.4 1184.0,904.9 1186.6,910.3"/>
+</g>
+<circle cx="1100.0" cy="270.0" r="13" fill="#c0392b"/>
+<text x="1760.0" y="240.0" font-size="22" text-anchor="end" fill="#1d2733" font-weight="normal">t = 0, at rest</text>
+<text x="1655.1828447548476" y="652.3081501806035" font-size="22" text-anchor="start" fill="#1d2733" font-weight="normal">mid-swing</text>
+<text x="1221.5814507329665" y="915.3063817620501" font-size="22" text-anchor="start" fill="#1d2733" font-weight="normal">later</text>
+<text x="1085" y="245" font-size="22" text-anchor="middle" fill="#c0392b" font-weight="normal">pinned end</text>
+<line x1="1800.0" y1="560.0" x2="1800.0" y2="700.0" stroke="#c0392b" stroke-width="3" />
+<polygon fill="#c0392b" points="1800.0,700.0 1806.2,685.3 1793.8,685.3"/>
+<text x="1800" y="540" font-size="28" text-anchor="middle" fill="#c0392b" font-weight="normal">g (−z)</text>
+<line x1="1100.0" y1="980.0" x2="1190.0" y2="980.0" stroke="#1d2733" stroke-width="3" />
+<polygon fill="#1d2733" points="1190.0,980.0 1175.3,973.8 1175.3,986.2"/>
+<text x="1200" y="988" font-size="24" text-anchor="start" fill="#1d2733" font-weight="normal">x</text>
+<line x1="1100.0" y1="980.0" x2="1100.0" y2="920.0" stroke="#1d2733" stroke-width="3" />
+<polygon fill="#1d2733" points="1100.0,920.0 1093.8,934.7 1106.2,934.7"/>
+<text x="1075" y="930" font-size="24" text-anchor="start" fill="#1d2733" font-weight="normal">z</text>
+<line x1="80.0" y1="920.0" x2="140.0" y2="920.0" stroke="#1769aa" stroke-width="7" />
+<text x="155" y="928" font-size="22" text-anchor="start" fill="#1d2733" font-weight="normal">Cable: diameter 15 mm, E = 10 MPa, no Rayleigh damping</text>
+<rect x="80" y="950" width="60" height="24" fill="#e8a33d"/>
+<text x="155" y="970" font-size="22" text-anchor="start" fill="#1d2733" font-weight="normal">Rigid box: 0.2 × 0.04 × 0.04 m, 0.32 kg; cable ends clamped to it</text>
+<circle cx="110.0" cy="1008.0" r="11" fill="#c0392b"/>
+<text x="155" y="1016" font-size="22" text-anchor="start" fill="#1d2733" font-weight="normal">Hinge to ground: position fixed, rotation free</text>
+<text x="1840" y="1040" font-size="20" text-anchor="end" fill="#556" font-weight="normal">Side-view deformation is illustrative, not solver output.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4NWM5ZDdkMy1jNjhlLTQ0ODItYjA2Zi03Njk1NmExNjQ4NTgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNRF9TFMjHCWRYzcO487qdQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNjA4MDNmNi0yMWI0LTRlOTctODcwNy0zMjk1NGFmZjhlYmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNos9X8i/Bx8I+1Y6tCHVZx0gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggrOTCP0TcCa5FCkVrb3rxgpNtv1oDYbuTeBrzdC04zoykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFNnRlcojWrHBbinDJi6C9sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHIE5SgB143KHT6cM4hrW2ZtDqc4HEiKPfjk8rPMu7RTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTlyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg1YzlkN2QzLWM2OGUtNDQ4Mi1iMDZmLTc2OTU2YTE2NDg1OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVlMDAxODMyLWE5OGMtNDk5My04YjNiLTg1NmU4MjY3YWVhN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCs5MI/RNwJrkUKRWtvevGCk22/WgNhu5N4GvN0LTjOjKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggIdDkW963+lYjMQWBDPpDPesKcY8f4Ttrr8Pnon7an4uiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggNU7GrwxirsX2zKlERLIy3+yFgueSfFJfElIS+VcsdPd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJKxrZgGAf9VO43QgnPpC94QC4SghQLX3P//AsPMzplx6XrPedGFhZ7btJibj1+RJKinQf1kn2C5jhYf8iptgqM=</c2pa:manifest></metadata></svg>
