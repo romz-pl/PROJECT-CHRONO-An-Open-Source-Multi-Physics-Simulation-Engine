@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="960" y="55" font-size="36" fill="#1f2937" text-anchor="middle" font-weight="bold">Continuous extrusion of a flexible beam into two counter-rotating lobed gears</text>
+<text x="960" y="90" font-size="20" fill="#64748b" text-anchor="middle">Geometry to scale · deformed wire shape is illustrative, not a computed result</text>
+<line x1="982.0" y1="804.6" x2="982.0" y2="582.6" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="982.0" cy="582.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="1138.9777054234135" y2="647.6222945765865" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1139.0" cy="647.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="1204.0" y2="804.6" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1204.0" cy="804.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="1138.9777054234135" y2="961.5777054234136" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1139.0" cy="961.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="982.0" y2="1026.6" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="982.0" cy="1026.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="825.0222945765864" y2="961.5777054234136" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="825.0" cy="961.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="760.0" y2="804.6" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="760.0" cy="804.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="804.6" x2="825.0222945765864" y2="647.6222945765865" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="825.0" cy="647.6" r="11.1" fill="#2563eb" stroke="none" stroke-width="2" />
+<circle cx="982.0" cy="804.6" r="96.2" fill="#2563eb" stroke="none" stroke-width="2" fill-opacity="0.18"/>
+<circle cx="982.0" cy="804.6" r="96.2" fill="none" stroke="#2563eb" stroke-width="3" />
+<circle cx="982.0" cy="804.6" r="6.0" fill="#2563eb" stroke="none" stroke-width="2" />
+<path d="M927.0 804.6 A55 55 0 1 1 982.0 859.6" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)"/>
+<text x="982.0" y="736.6" font-size="22" fill="#c2410c" text-anchor="middle">ω = −0.18 rad/s</text>
+<line x1="982.0" y1="375.4" x2="897.0442780149501" y2="170.29874378249434" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="897.0" cy="170.3" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="1066.9557219850499" y2="170.29874378249434" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1067.0" cy="170.3" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="1187.1012562175056" y2="290.4442780149501" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1187.1" cy="290.4" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="1187.1012562175056" y2="460.35572198504997" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1187.1" cy="460.4" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="1066.9557219850499" y2="580.5012562175057" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="1067.0" cy="580.5" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="897.0442780149501" y2="580.5012562175057" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="897.0" cy="580.5" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="776.8987437824943" y2="460.35572198504997" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="776.9" cy="460.4" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<line x1="982.0" y1="375.4" x2="776.8987437824943" y2="290.44427801495016" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5 6"/>
+<circle cx="776.9" cy="290.4" r="11.1" fill="#0d9488" stroke="none" stroke-width="2" />
+<circle cx="982.0" cy="375.4" r="96.2" fill="#0d9488" stroke="none" stroke-width="2" fill-opacity="0.18"/>
+<circle cx="982.0" cy="375.4" r="96.2" fill="none" stroke="#0d9488" stroke-width="3" />
+<circle cx="982.0" cy="375.4" r="6.0" fill="#0d9488" stroke="none" stroke-width="2" />
+<path d="M927.0 375.4 A55 55 0 1 0 982.0 320.4" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#a)"/>
+<text x="982.0" y="457.4" font-size="22" fill="#c2410c" text-anchor="middle">ω = +0.18 rad/s</text>
+<path d="M760 590 L940 590 C965 590 964 567 983 567 C1012 567 1028 605 1067 603 C1102 601 1095 546 1135 550 C1172 554 1160 612 1200 604" fill="none" stroke="#334155" stroke-width="7.4" stroke-linecap="round"/>
+<circle cx="771.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="782.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="793.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="804.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="815.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="826.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="837.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="848.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="859.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="870.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="881.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="892.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="903.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="914.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="925.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<circle cx="936.0" cy="590.0" r="2.2" fill="#fbbf24" stroke="none" stroke-width="2" />
+<rect x="690" y="567" width="70" height="46" rx="4" fill="#64748b"/>
+<text x="725" y="548" font-size="22" fill="#1f2937" text-anchor="middle">Extruder</text>
+<line x1="695" y1="640" x2="760" y2="640" stroke="#c2410c" stroke-width="4" marker-end="url(#a)"/>
+<text x="725" y="668" font-size="20" fill="#c2410c" text-anchor="middle">0.08 m/s</text>
+<line x1="1215" y1="590" x2="1255" y2="590" stroke="#c2410c" stroke-width="4" marker-end="url(#a)"/>
+<line x1="665" y1="1020" x2="725" y2="1020" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<line x1="665" y1="1020" x2="665" y2="960" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text x="732" y="1027" font-size="20" fill="#1f2937" >x</text>
+<text x="658" y="950" font-size="20" fill="#1f2937" >y</text>
+<rect x="40" y="125" width="590" height="430" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="64" y="165" font-size="24" fill="#1f2937" font-weight="bold">Beam discretisation</text>
+<line x1="115" y1="310" x2="505.0" y2="310" stroke="#334155" stroke-width="130.0" stroke-opacity="0.35"/>
+<circle cx="115.0" cy="310.0" r="74.8" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="115.0" cy="310.0" r="7.0" fill="#334155" stroke="none" stroke-width="2" />
+<circle cx="310.0" cy="310.0" r="74.8" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="310.0" cy="310.0" r="7.0" fill="#334155" stroke="none" stroke-width="2" />
+<circle cx="505.0" cy="310.0" r="74.8" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="505.0" cy="310.0" r="7.0" fill="#334155" stroke="none" stroke-width="2" />
+<line x1="115" y1="420" x2="310.0" y2="420" stroke="#475569" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="212.5" y="450" font-size="20" fill="#1f2937" text-anchor="middle">element: 15 mm</text>
+<text x="335" y="210" font-size="20" fill="#dc2626" text-anchor="middle">contact sphere r = 5.75 mm</text>
+<text x="64" y="495" font-size="21" fill="#1f2937" >IGA Cosserat beam, order 1 · wire Ø 10 mm</text>
+<text x="64" y="528" font-size="21" fill="#1f2937" >3.5 mm gap between neighbouring spheres</text>
+<rect x="40" y="580" width="590" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="64" y="620" font-size="24" fill="#1f2937" font-weight="bold">Penalty contact (Hooke)</text>
+<circle cx="140.0" cy="740.0" r="48.0" fill="#334155" stroke="none" stroke-width="2" />
+<circle cx="400.0" cy="740.0" r="48.0" fill="#2563eb" stroke="none" stroke-width="2" />
+<path d="M188 715h40l10-14 20 28 20-28 20 28 10-14h44" fill="none" stroke="#475569" stroke-width="3"/>
+<line x1="188" y1="765" x2="250" y2="765" stroke="#475569" stroke-width="2" />
+<line x1="290" y1="765" x2="352" y2="765" stroke="#475569" stroke-width="2" />
+<path d="M250 750h40v30h-40" fill="none" stroke="#475569" stroke-width="3"/>
+<line x1="270" y1="752" x2="270" y2="778" stroke="#475569" stroke-width="4" />
+<text x="140" y="816" font-size="20" fill="#1f2937" text-anchor="middle">wire node</text>
+<text x="400" y="816" font-size="20" fill="#1f2937" text-anchor="middle">gear lobe</text>
+<text x="475" y="715" font-size="21" fill="#1f2937" >Kn = Kt = 350</text>
+<text x="475" y="753" font-size="21" fill="#1f2937" >Gn = Gt = 25</text>
+<text x="475" y="791" font-size="21" fill="#1f2937" >μ = 0.2</text>
+<text x="64" y="858" font-size="21" fill="#1f2937" >Small overlap produces a restoring force</text>
+<rect x="1290" y="125" width="590" height="430" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="1314" y="165" font-size="24" fill="#1f2937" font-weight="bold">Each time step, Δt = 0.2 ms</text>
+<rect x="1320" y="190" width="530" height="42" rx="8" fill="#e2e8f0"/>
+<text x="1585" y="218" font-size="21" fill="#1f2937" text-anchor="middle">Render current state</text>
+<line x1="1585" y1="232" x2="1585" y2="248" stroke="#c2410c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1320" y="250" width="530" height="42" rx="8" fill="#e2e8f0"/>
+<text x="1585" y="278" font-size="21" fill="#1f2937" text-anchor="middle">Detect contacts (Bullet)</text>
+<line x1="1585" y1="292" x2="1585" y2="308" stroke="#c2410c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1320" y="310" width="530" height="42" rx="8" fill="#e2e8f0"/>
+<text x="1585" y="338" font-size="21" fill="#1f2937" text-anchor="middle">Assemble forces and system matrices</text>
+<line x1="1585" y1="352" x2="1585" y2="368" stroke="#c2410c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1320" y="370" width="530" height="42" rx="8" fill="#e2e8f0"/>
+<text x="1585" y="398" font-size="21" fill="#1f2937" text-anchor="middle">Solve with PARDISO, advance state</text>
+<line x1="1585" y1="412" x2="1585" y2="428" stroke="#c2410c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1320" y="430" width="530" height="42" rx="8" fill="#e2e8f0"/>
+<text x="1585" y="458" font-size="21" fill="#1f2937" text-anchor="middle">Extrude: add elements when needed</text>
+<line x1="1585" y1="472" x2="1585" y2="488" stroke="#c2410c" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1320" y="490" width="530" height="42" rx="8" fill="#e2e8f0"/>
+<text x="1585" y="518" font-size="21" fill="#1f2937" text-anchor="middle">Topology changed? Update sparsity pattern</text>
+<rect x="1290" y="580" width="590" height="300" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="1314" y="620" font-size="24" fill="#1f2937" font-weight="bold">Physics</text>
+<text x="1314" y="660" font-size="21" fill="#1f2937" >Beam: bending, torsion, shear, axial strain</text>
+<text x="1314" y="700" font-size="21" fill="#1f2937" >Elasticity E = 0.5 GPa, damping, plasticity</text>
+<text x="1314" y="740" font-size="21" fill="#1f2937" >Density 2700 kg/m³</text>
+<text x="1314" y="780" font-size="21" fill="#1f2937" >Gravity off for the beam</text>
+<text x="1314" y="820" font-size="21" fill="#1f2937" >Lobe speed ≈ 0.054 m/s &lt; feed 0.08 m/s,</text>
+<text x="1314" y="860" font-size="21" fill="#1f2937" >so the wire is expected to buckle and fold</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozZjFmOTAwMy0wNjE4LTQ0ZTctYTI5ZC1mOTM1MTMxNDgzZDAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaD5M7/s0121HWHMWJd0ywzcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1OTE4YWY3NC1lODY0LTRiNjEtYTY2MS1iMjkxOTU4ZTZjYTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNovZDV8Oh7pivL8i0B/fiD6QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzEX3mYwKTr9fFNvOenlWTIDYpXBVmT4MV/J7iQd9nUGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPrE+i/afJBn+dFivMXucMQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJwzkxCbyemQDLzdjJsI8iURMLU72sfO2b711EUDVGJ1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTJaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNmMWY5MDAzLTA2MTgtNDRlNy1hMjlkLWY5MzUxMzE0ODNkMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE0ZWY4Yzk2LTdiMGItNGZkNC05MmI5LWZmMjg3NzgwZDliZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDMRfeZjApOv18U2856eVZMgNilcFWZPgxX8nuJB32dQaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggTVKH4w7fBYLuwidGnN0SQ+QBXTzh0YSGvy+DlO9ZMyeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg2CKpZvSzwQcQwZqh1/IvWTQ1vqWybaUl8jiPRu+NsQx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOAuhFu32QLCJTeGbRomgVBo6OeJ2kFucwxEmbI5NZkjPdHbj/PkUPrr7PkLb2AZmLWxYNoilAxTkY7WQsjirsE=</c2pa:manifest></metadata></svg>
