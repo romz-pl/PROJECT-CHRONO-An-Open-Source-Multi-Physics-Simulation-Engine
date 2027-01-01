@@ -8,6 +8,7 @@
 
 ## Demos
 
++ [fea](./demos/fea/README.md)
 + [fsi / sph](./demos/fsi/sph/README.md)
 + [fsi / tdpf](./demos/fsi/tdpf/README.md)
 + [mbs](./demos/mbs/README.md)
