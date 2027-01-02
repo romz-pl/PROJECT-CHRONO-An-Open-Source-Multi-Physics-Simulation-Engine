@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c0392b"/></marker></defs>
+<rect width="1920" height="1080" fill="#fbfaf7"/>
+<text x="960" y="70" font-size="44" fill="#222" text-anchor="middle" font-weight="bold">ANCF contact: shell plate, cable and rigid ground</text>
+<text x="960" y="115" font-size="24" fill="#666" text-anchor="middle" font-weight="normal">Schematic side view (x–z plane). Shapes after t = 0 are illustrative, not simulation output.</text>
+<rect x="50" y="150" width="580" height="740" rx="16" fill="#fff" stroke="#ddd" stroke-width="2"/>
+<text x="340" y="200" font-size="32" fill="#222" text-anchor="middle" font-weight="bold">1. Release (t = 0)</text>
+<text x="340" y="238" font-size="22" fill="#555" text-anchor="middle" font-weight="normal">Both flexible bodies fall under gravity</text>
+<rect x="80" y="800" width="520" height="45" fill="#b8b5ae" stroke="#6f6c66" stroke-width="3"/>
+<text x="340" y="830" font-size="20" fill="#222" text-anchor="middle" font-weight="normal">Fixed rigid ground (z = 0)</text>
+<line x1="190" y1="405" x2="190" y2="475" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<line x1="340" y1="405" x2="340" y2="475" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<line x1="490" y1="405" x2="490" y2="475" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<text x="560" y="450" font-size="22" fill="#c0392b" text-anchor="middle" font-weight="normal">g = 9.8 m/s²</text>
+<polyline fill="none" stroke="#2471a3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points="235,560 261,574 288,588 314,602 340,616 366,630 392,644 419,658 445,672"/>
+<circle cx="235" cy="560" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="261" cy="574" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="288" cy="588" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="314" cy="602" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="340" cy="616" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="366" cy="630" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="392" cy="644" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="419" cy="658" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="445" cy="672" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<polyline fill="none" stroke="#1e8449" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points="140,380 190,380 240,380 290,380 340,380 390,380 440,380 490,380 540,380"/>
+<circle cx="140" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="190" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="240" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="290" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="340" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="390" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="440" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="490" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="540" cy="380" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<text x="340" y="345" font-size="22" fill="#1e8449" text-anchor="middle" font-weight="normal">ANCF shell plate (z ≈ 0.5 m)</text>
+<text x="340" y="720" font-size="22" fill="#2471a3" text-anchor="middle" font-weight="normal">ANCF cable, 8 elements (z = 0.3 → 0.2 m)</text>
+<rect x="670" y="150" width="580" height="740" rx="16" fill="#fff" stroke="#ddd" stroke-width="2"/>
+<text x="960" y="200" font-size="32" fill="#222" text-anchor="middle" font-weight="bold">2. Impact</text>
+<text x="960" y="238" font-size="22" fill="#555" text-anchor="middle" font-weight="normal">Shell and cable deform on contact</text>
+<rect x="700" y="800" width="520" height="45" fill="#b8b5ae" stroke="#6f6c66" stroke-width="3"/>
+<text x="960" y="830" font-size="20" fill="#222" text-anchor="middle" font-weight="normal">Fixed rigid ground (z = 0)</text>
+<line x1="810" y1="560" x2="810" y2="640" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<line x1="1110" y1="560" x2="1110" y2="640" stroke="#c0392b" stroke-width="4" marker-end="url(#a)"/>
+<circle cx="910" cy="700" r="34" fill="none" stroke="#e67e22" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="960" y="620" font-size="22" fill="#e67e22" text-anchor="middle" font-weight="normal">SMC penalty contact forces</text>
+<polyline fill="none" stroke="#2471a3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points="855,700 881,712 908,724 934,736 960,748 986,760 1012,770 1039,780 1065,788"/>
+<circle cx="855" cy="700" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="881" cy="712" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="908" cy="724" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="934" cy="736" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="960" cy="748" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="986" cy="760" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1012" cy="770" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1039" cy="780" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1065" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<polyline fill="none" stroke="#1e8449" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points="760,738 810,715 860,692 910,678 960,690 1010,706 1060,725 1110,748 1160,772"/>
+<circle cx="760" cy="738" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="810" cy="715" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="860" cy="692" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="910" cy="678" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="960" cy="690" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1010" cy="706" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1060" cy="725" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1110" cy="748" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1160" cy="772" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<rect x="1290" y="150" width="580" height="740" rx="16" fill="#fff" stroke="#ddd" stroke-width="2"/>
+<text x="1580" y="200" font-size="32" fill="#222" text-anchor="middle" font-weight="bold">3. Settling</text>
+<text x="1580" y="238" font-size="22" fill="#555" text-anchor="middle" font-weight="normal">Damping and friction dissipate energy</text>
+<rect x="1320" y="800" width="520" height="45" fill="#b8b5ae" stroke="#6f6c66" stroke-width="3"/>
+<text x="1580" y="830" font-size="20" fill="#222" text-anchor="middle" font-weight="normal">Fixed rigid ground (z = 0)</text>
+<polyline fill="none" stroke="#2471a3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points="1475,788 1501,788 1528,788 1554,788 1580,788 1606,788 1632,788 1659,788 1685,788"/>
+<circle cx="1475" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1501" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1528" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1554" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1580" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1606" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1632" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1659" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<circle cx="1685" cy="788" r="7" fill="#fff" stroke="#2471a3" stroke-width="3"/>
+<polyline fill="none" stroke="#1e8449" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" points="1380,790 1430,788 1480,776 1530,766 1580,764 1630,766 1680,776 1730,788 1780,790"/>
+<circle cx="1380" cy="790" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1430" cy="788" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1480" cy="776" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1530" cy="766" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1580" cy="764" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1630" cy="766" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1680" cy="776" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1730" cy="788" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<circle cx="1780" cy="790" r="8" fill="#fff" stroke="#1e8449" stroke-width="3"/>
+<path d="M626 500l30 20l-30 20z" fill="#444"/>
+<path d="M1246 500l30 20l-30 20z" fill="#444"/>
+<text x="960" y="945" font-size="26" fill="#222" text-anchor="middle" font-weight="normal">Contact: node clouds (radius 8 mm shell, 10 mm cable) · Bullet detection · friction 0.3 · restitution 0.5</text>
+<text x="960" y="990" font-size="26" fill="#222" text-anchor="middle" font-weight="normal">Solution: HHT (α = −0.2), Δt = 5×10<tspan dy='-10' font-size='18'>−4</tspan><tspan dy='10'> s · MINRES with diagonal preconditioner and warm start</tspan></text>
+<text x="960" y="1040" font-size="22" fill="#666" text-anchor="middle" font-weight="normal">Not to scale. Plate geometry comes from Plate.mesh, which was not provided.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3NDViM2RmMi00NjFhLTQ3YWItYjBhMi1hNGU3NDI3NWU4MzYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPukPj5nsj83SJuzN+wiOnsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxNTk4YWZjZi0wNTdhLTQyMjAtOWExYS1hYjdmM2E0ODE2MzFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoTuc8EGd6tmD/6Mnxh3VjrwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggRVEhv4Ui6bFJ2/3eBrTuhXnhLfmOSx2M5JOcRPIRx+ikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFL8Ik27zESnbN5u5mufYpcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIC9oZnnU/xbwtPZArzivouKBM9fAXu97BXHtahx2xHoXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSZHZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc0NWIzZGYyLTQ2MWEtNDdhYi1iMGEyLWE0ZTc0Mjc1ZTgzNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNhODAzNWIxLWNkMzAtNDQ4YS05YTcxLWFjNGNiZGJmNmIyOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBFUSG/hSLpsUnb/d4GtO6FeeEt+Y5LHYzkk5xE8hHH6KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQjeVy2uSLYxyIYExdDBkKv2Vs2YY6RBgxNSTBNrLydeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggm7IQ96vpD7kSKrfo0xDSeOsXgV5zb1wD4Qb21DOtyHZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE4sGs5AAf26rrKB4ZBEAVPA+ED2XOeXq+8Q4S0SXSmETfoZBiqAX1CsayGkjfE17TT776ZEdf3U+uobhaD0O/M=</c2pa:manifest></metadata></svg>
