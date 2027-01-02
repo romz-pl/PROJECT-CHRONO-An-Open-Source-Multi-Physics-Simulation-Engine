@@ -86,6 +86,41 @@
 <td><img src="./demo_FEA_dynamics/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_FEA_electrostatics/README.md">demo_FEA_electrostatics</a></td>
+<td><img src="./demo_FEA_electrostatics/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_explicit_projected/README.md">demo_FEA_explicit_projected</a></td>
+<td><img src="./demo_FEA_explicit_projected/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_ffrf_boom/README.md">demo_FEA_ffrf_boom</a></td>
+<td><img src="./demo_FEA_ffrf_boom/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_ffrf_ladder/README.md">demo_FEA_ffrf_ladder</a></td>
+<td><img src="./demo_FEA_ffrf_ladder/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_ffrf_substructuring/README.md">demo_FEA_ffrf_substructuring</a></td>
+<td><img src="./demo_FEA_ffrf_substructuring/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_ffrf_visualization/README.md">demo_FEA_ffrf_visualization</a></td>
+<td><img src="./demo_FEA_ffrf_visualization/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_hexaANCF_3813/README.md">demo_FEA_hexaANCF_3813</a></td>
+<td><img src="./demo_FEA_hexaANCF_3813/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
