@@ -51,6 +51,41 @@
 <td><img src="./demo_FEA_cablesMKL/fig_1.svg" width="40%"></td>
 </tr>
 
+<tr>
+<td><a href="./demo_FEA_cablesMUMPS/README.md">demo_FEA_cablesMUMPS</a></td>
+<td><img src="./demo_FEA_cablesMUMPS/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_checkpoint/README.md">demo_FEA_checkpoint</a></td>
+<td><img src="./demo_FEA_checkpoint/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_contactsANCF_SMC/README.md">demo_FEA_contactsANCF_SMC</a></td>
+<td><img src="./demo_FEA_contactsANCF_SMC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_contacts_NSC/README.md">demo_FEA_contacts_NSC</a></td>
+<td><img src="./demo_FEA_contacts_NSC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_contacts_SMC/README.md">demo_FEA_contacts_SMC</a></td>
+<td><img src="./demo_FEA_contacts_SMC/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_cosimulate_load/README.md">demo_FEA_cosimulate_load</a></td>
+<td><img src="./demo_FEA_cosimulate_load/fig_1.svg" width="40%"></td>
+</tr>
+
+<tr>
+<td><a href="./demo_FEA_dynamics/README.md">demo_FEA_dynamics</a></td>
+<td><img src="./demo_FEA_dynamics/fig_1.svg" width="40%"></td>
+</tr>
+
 </table>
 
 > [!NOTE]
