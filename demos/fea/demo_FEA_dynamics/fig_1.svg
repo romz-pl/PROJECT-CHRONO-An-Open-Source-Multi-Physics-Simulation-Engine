@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c62828"/></marker><marker id="d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="960" y="52" font-size="36" fill="#222" text-anchor="middle" font-weight="bold">Chrono FEA dynamics: physical setup of the five tests</text>
+<rect x="30" y="80" width="610" height="455" rx="14" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+<text x="335.0" y="116" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">Test 1: soft undamped spring</text>
+<text x="335.0" y="491" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">k = 2000 N/m, c = 0, m = 100 kg per node</text>
+<text x="335.0" y="517" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">Δt = 0.01 s, T = 2 s</text>
+<line x1="280.0" y1="434" x2="390.0" y2="434" stroke="#333" stroke-width="4" />
+<line x1="285.0" y1="434" x2="271.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="305.0" y1="434" x2="291.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="325.0" y1="434" x2="311.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="345.0" y1="434" x2="331.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="365.0" y1="434" x2="351.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="385.0" y1="434" x2="371.0" y2="452" stroke="#333" stroke-width="2" />
+<polyline fill="none" stroke="#333" stroke-width="4" points="335.0,245 335.0,275 313.0,280.75 357.0,292.25 313.0,303.75 357.0,315.25 313.0,326.75 357.0,338.25 313.0,349.75 357.0,361.25 313.0,372.75 357.0,384.25 335.0,390 335.0,420"/>
+<circle cx="335.0" cy="420" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<circle cx="335.0" cy="245" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<circle cx="335.0" cy="215" r="13" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="305.0" y1="245" x2="305.0" y2="215" stroke="#1565c0" stroke-width="3" marker-end="url(#d)"/>
+<line x1="299.0" y1="245" x2="327.0" y2="245" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="295.0" y="236.0" font-size="19" fill="#1565c0" text-anchor="end" font-weight="normal">+0.1 m</text>
+<line x1="335.0" y1="199" x2="335.0" y2="135" stroke="#c62828" stroke-width="5" marker-end="url(#f)"/>
+<text x="347.0" y="160" font-size="20" fill="#c62828" text-anchor="start" font-weight="normal">F = 5 N</text>
+<text x="365.0" y="252" font-size="20" fill="#222" text-anchor="start" font-weight="normal">B</text>
+<text x="365.0" y="426" font-size="20" fill="#222" text-anchor="start" font-weight="normal">A (fixed)</text>
+<rect x="1280" y="80" width="610" height="455" rx="14" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+<text x="1585.0" y="116" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">Test 3: stiff damped spring</text>
+<text x="1585.0" y="491" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">k = 20 000 N/m, c = 200 N·s/m, m = 0.1 kg per node</text>
+<text x="1585.0" y="517" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">Δt = 0.001 s, T = 0.2 s</text>
+<line x1="1530.0" y1="434" x2="1640.0" y2="434" stroke="#333" stroke-width="4" />
+<line x1="1535.0" y1="434" x2="1521.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="1555.0" y1="434" x2="1541.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="1575.0" y1="434" x2="1561.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="1595.0" y1="434" x2="1581.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="1615.0" y1="434" x2="1601.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="1635.0" y1="434" x2="1621.0" y2="452" stroke="#333" stroke-width="2" />
+<polyline fill="none" stroke="#333" stroke-width="4" points="1585.0,245 1585.0,275 1563.0,280.75 1607.0,292.25 1563.0,303.75 1607.0,315.25 1563.0,326.75 1607.0,338.25 1563.0,349.75 1607.0,361.25 1563.0,372.75 1607.0,384.25 1585.0,390 1585.0,420"/>
+<circle cx="1585.0" cy="420" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<circle cx="1585.0" cy="245" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<circle cx="1585.0" cy="215" r="13" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="1555.0" y1="245" x2="1555.0" y2="215" stroke="#1565c0" stroke-width="3" marker-end="url(#d)"/>
+<line x1="1549.0" y1="245" x2="1577.0" y2="245" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1545.0" y="236.0" font-size="19" fill="#1565c0" text-anchor="end" font-weight="normal">+0.1 m</text>
+<line x1="1585.0" y1="199" x2="1585.0" y2="135" stroke="#c62828" stroke-width="5" marker-end="url(#f)"/>
+<text x="1597.0" y="160" font-size="20" fill="#c62828" text-anchor="start" font-weight="normal">F = 5 N</text>
+<text x="1615.0" y="252" font-size="20" fill="#222" text-anchor="start" font-weight="normal">B</text>
+<text x="1615.0" y="426" font-size="20" fill="#222" text-anchor="start" font-weight="normal">A (fixed)</text>
+<rect x="655" y="80" width="610" height="455" rx="14" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+<text x="960.0" y="116" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">Test 2: elastic bar</text>
+<text x="960.0" y="491" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">E = 10 MPa, A = 0.002 m², L = 1 m, m = 0.2 kg</text>
+<text x="960.0" y="517" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">Δt = 0.001 s, T = 0.2 s</text>
+<line x1="905.0" y1="434" x2="1015.0" y2="434" stroke="#333" stroke-width="4" />
+<line x1="910.0" y1="434" x2="896.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="930.0" y1="434" x2="916.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="950.0" y1="434" x2="936.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="970.0" y1="434" x2="956.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="990.0" y1="434" x2="976.0" y2="452" stroke="#333" stroke-width="2" />
+<line x1="1010.0" y1="434" x2="996.0" y2="452" stroke="#333" stroke-width="2" />
+<rect x="949.0" y="245" width="22" height="175" fill="#90a4ae" stroke="#333" stroke-width="3"/>
+<circle cx="960.0" cy="420" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<circle cx="960.0" cy="245" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<circle cx="960.0" cy="215" r="13" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="930.0" y1="245" x2="930.0" y2="215" stroke="#1565c0" stroke-width="3" marker-end="url(#d)"/>
+<line x1="924.0" y1="245" x2="952.0" y2="245" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="920.0" y="236.0" font-size="19" fill="#1565c0" text-anchor="end" font-weight="normal">+0.1 m</text>
+<line x1="960.0" y1="199" x2="960.0" y2="135" stroke="#c62828" stroke-width="5" marker-end="url(#f)"/>
+<text x="972.0" y="160" font-size="20" fill="#c62828" text-anchor="start" font-weight="normal">F = 5 N</text>
+<text x="990.0" y="252" font-size="20" fill="#222" text-anchor="start" font-weight="normal">B</text>
+<text x="990.0" y="426" font-size="20" fill="#222" text-anchor="start" font-weight="normal">A (fixed)</text>
+<rect x="30" y="555" width="925" height="455" rx="14" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+<text x="492.5" y="591" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">Test 4: corotational tetrahedron</text>
+<text x="492.5" y="966" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">E = 10 MPa, ν = 0.3, ρ = 1000 kg/m³, β = 0.01, plus 200 kg per node</text>
+<text x="492.5" y="992" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">Δt = 0.001 s, T = 0.1 s</text>
+<polygon points="290,940 430,680 660,880" fill="#90a4ae" opacity="0.35"/>
+<line x1="430" y1="880" x2="290" y2="940" stroke="#333" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="430" y1="880" x2="430" y2="680" stroke="#333" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="430" y1="880" x2="660" y2="880" stroke="#333" stroke-width="3" stroke-dasharray="9 7"/>
+<line x1="290" y1="940" x2="430" y2="680" stroke="#333" stroke-width="3" />
+<line x1="290" y1="940" x2="660" y2="880" stroke="#333" stroke-width="3" />
+<line x1="430" y1="680" x2="660" y2="880" stroke="#333" stroke-width="3" />
+<circle cx="430" cy="880" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<text x="444" y="868" font-size="20" fill="#222" text-anchor="start" font-weight="normal">1 (0,0,0) fixed</text>
+<circle cx="290" cy="940" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<text x="268" y="946" font-size="20" fill="#222" text-anchor="end" font-weight="normal">2 (0,0,1) fixed</text>
+<circle cx="660" cy="880" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<text x="684" y="886" font-size="20" fill="#222" text-anchor="start" font-weight="normal">4 (1,0,0) fixed</text>
+<circle cx="430" cy="680" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<circle cx="430" cy="645" r="13" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="400" y1="680" x2="400" y2="645" stroke="#1565c0" stroke-width="3" marker-end="url(#d)"/>
+<line x1="394" y1="680" x2="422" y2="680" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="390" y="668.5" font-size="19" fill="#1565c0" text-anchor="end" font-weight="normal">+0.01 m (exaggerated)</text>
+<text x="452" y="695" font-size="20" fill="#222" text-anchor="start" font-weight="normal">3 (0,1,0) free</text>
+<rect x="975" y="555" width="915" height="455" rx="14" fill="#fafafa" stroke="#cfd8dc" stroke-width="2"/>
+<text x="1432.5" y="591" font-size="24" fill="#222" text-anchor="middle" font-weight="bold">Test 5: two-bar chain</text>
+<text x="1432.5" y="966" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">Each bar as in test 2</text>
+<text x="1432.5" y="992" font-size="19" fill="#222" text-anchor="middle" font-weight="normal">Δt = 0.001 s, T = 0.2 s</text>
+<line x1="1377" y1="929" x2="1487" y2="929" stroke="#333" stroke-width="4" />
+<line x1="1382" y1="929" x2="1368" y2="947" stroke="#333" stroke-width="2" />
+<line x1="1402" y1="929" x2="1388" y2="947" stroke="#333" stroke-width="2" />
+<line x1="1422" y1="929" x2="1408" y2="947" stroke="#333" stroke-width="2" />
+<line x1="1442" y1="929" x2="1428" y2="947" stroke="#333" stroke-width="2" />
+<line x1="1462" y1="929" x2="1448" y2="947" stroke="#333" stroke-width="2" />
+<line x1="1482" y1="929" x2="1468" y2="947" stroke="#333" stroke-width="2" />
+<rect x="1421" y="800" width="22" height="115" fill="#90a4ae" stroke="#333" stroke-width="3"/>
+<rect x="1421" y="685" width="22" height="115" fill="#90a4ae" stroke="#333" stroke-width="3"/>
+<circle cx="1432" cy="915" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<circle cx="1432" cy="800" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<circle cx="1432" cy="685" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<circle cx="1432" cy="655" r="13" fill="none" stroke="#1565c0" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="1402" y1="685" x2="1402" y2="655" stroke="#1565c0" stroke-width="3" marker-end="url(#d)"/>
+<line x1="1396" y1="685" x2="1424" y2="685" stroke="#1565c0" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="1392" y="676.0" font-size="19" fill="#1565c0" text-anchor="end" font-weight="normal">+0.1 m</text>
+<line x1="1432" y1="639" x2="1432" y2="575" stroke="#c62828" stroke-width="5" marker-end="url(#f)"/>
+<text x="1444" y="600" font-size="20" fill="#c62828" text-anchor="start" font-weight="normal">2 N</text>
+<line x1="1487" y1="800" x2="1487" y2="740" stroke="#c62828" stroke-width="5" marker-end="url(#f)"/>
+<line x1="1445" y1="800" x2="1487" y2="800" stroke="#c62828" stroke-width="2" />
+<text x="1500" y="775" font-size="20" fill="#c62828" text-anchor="start" font-weight="normal">5 N</text>
+<text x="1404" y="806" font-size="20" fill="#222" text-anchor="end" font-weight="normal">B</text>
+<text x="1404" y="921" font-size="20" fill="#222" text-anchor="end" font-weight="normal">A (fixed)</text>
+<text x="1460" y="691" font-size="20" fill="#222" text-anchor="start" font-weight="normal">C</text>
+<line x1="80" y1="470" x2="80" y2="400" stroke="#333" stroke-width="3" marker-end="url(#k)"/>
+<text x="80" y="388" font-size="20" fill="#222" text-anchor="middle" font-weight="normal">y</text>
+<line x1="900" y1="640" x2="900" y2="710" stroke="#333" stroke-width="3" marker-end="url(#k)"/>
+<text x="900" y="732" font-size="18" fill="#222" text-anchor="middle" font-weight="normal">g (library default)</text>
+<circle cx="520" cy="1045" r="13" fill="#333" stroke="#222" stroke-width="3"/>
+<text x="542" y="1052" font-size="20" fill="#222" text-anchor="start" font-weight="normal">fixed node</text>
+<circle cx="700" cy="1045" r="13" fill="#ffb300" stroke="#222" stroke-width="3"/>
+<text x="722" y="1052" font-size="20" fill="#222" text-anchor="start" font-weight="normal">free node</text>
+<line x1="870" y1="1045" x2="930" y2="1045" stroke="#c62828" stroke-width="5" marker-end="url(#f)"/>
+<text x="945" y="1052" font-size="20" fill="#222" text-anchor="start" font-weight="normal">applied force</text>
+<line x1="1140" y1="1045" x2="1200" y2="1045" stroke="#1565c0" stroke-width="3" marker-end="url(#d)"/>
+<text x="1215" y="1052" font-size="20" fill="#222" text-anchor="start" font-weight="normal">initial displacement (not to scale)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiM2Y1ZDYyYS0yNjBlLTRhNzAtOGU2Zi0zYWI4OWY3ZDU0M2UAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGccUO73aQRLS2kojnkBk5IAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZWExODg2Yi1iYjQ4LTRmN2MtYmQ3MC0wYTlmMjNlYzBmZGRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoMH+a2GQtYfhHcfv2rxZcgQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggygHf8J2SgpF6dz/DC96kG5s8JBNPvGuBIvv9gYjfkyGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCDadL9o24mGaZJnBQDXdeMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBHLdK47vHI5StoSflBbONSYb6UNrFSGW7+ICoP6phOqZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTZzZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIzZjVkNjJhLTI2MGUtNGE3MC04ZTZmLTNhYjg5ZjdkNTQzZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU5ZDU2ODNhLWI2MDQtNGJmMi1iOWE5LWU0NzQ0ZWM3NzRiOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDKAd/wnZKCkXp3P8ML3qQbmzwkE0+8a4Ei+/2BiN+TIaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggkc0CIEzJCPD4DhwkNQsbfxH9tzf3NijKmeOy0J1VqjCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggoJ4UxFllVlE3bjDl65bGi6ITGdRUxO/wOlBd/YsDD/J0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQH6SSfUgxmtcXXzm/ppU3Fbgu6pqlfMtTK10VUcF84nA6ym4IkeQhcQmeJ2qQKebcXRNs4NaqiU00W767sVnDY4=</c2pa:manifest></metadata></svg>
